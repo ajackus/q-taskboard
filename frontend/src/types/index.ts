@@ -21,6 +21,13 @@ export type ApiTask = {
   assignee?: ApiUser | null;
 };
 
+export type ApiComment = {
+  id: string;
+  body: string;
+  created_at: string;
+  author: ApiUser;
+};
+
 export type ApiProjectMember = {
   id: string;
   role: Role;

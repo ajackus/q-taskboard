@@ -1,7 +1,7 @@
 import pytest
 from rest_framework.test import APIClient
 from users.models import User
-from projects.models import Project, Membership, Task
+from projects.models import Project, Membership, Task, Comment
 from projects import airtable_client
 from projects.airtable_mock import MockAirtableTable
 
@@ -206,3 +206,95 @@ class TestExport:
         assert response.data['failed'] == 1
         assert len(response.data['errors']) == 1
         assert 'Good task' in [r['Title'] for r in mock_table.records.values()]
+
+
+@pytest.mark.django_db
+class TestComments:
+    def _login(self, client, email='meera@taskboard.dev'):
+        resp = client.post('/api/auth/login', {'email': email, 'password': 'password123'}, format='json')
+        client.credentials(HTTP_AUTHORIZATION=f"Bearer {resp.data['token']}")
+
+    def test_member_can_post_comment(self, client, user):
+        project = Project.objects.create(name='P', owner=user)
+        Membership.objects.create(user=user, project=project, role='member')
+        task = Task.objects.create(project=project, title='A task', created_by=user)
+
+        self._login(client)
+        response = client.post(f'/api/tasks/{task.id}/comments', {'body': 'looks good'}, format='json')
+
+        assert response.status_code == 201
+        assert response.data['comment']['body'] == 'looks good'
+        assert response.data['comment']['author']['email'] == 'meera@taskboard.dev'
+
+    def test_comments_listed_chronologically_with_author(self, client, user):
+        owner = User.objects.create_user(email='owner@example.com', name='Owner', password='password123')
+        project = Project.objects.create(name='P', owner=owner)
+        Membership.objects.create(user=owner, project=project, role='admin')
+        Membership.objects.create(user=user, project=project, role='member')
+        task = Task.objects.create(project=project, title='A task', created_by=owner)
+        first = Comment.objects.create(task=task, author=owner, body='first')
+        second = Comment.objects.create(task=task, author=user, body='second')
+
+        self._login(client)
+        response = client.get(f'/api/tasks/{task.id}/comments')
+
+        assert response.status_code == 200
+        bodies = [c['body'] for c in response.data['comments']]
+        assert bodies == ['first', 'second']
+        assert response.data['comments'][0]['author']['name'] == 'Owner'
+        assert response.data['comments'][1]['id'] == str(second.id)
+        assert response.data['comments'][0]['id'] == str(first.id)
+
+    def test_viewer_can_read_but_not_post(self, client, user):
+        owner = User.objects.create_user(email='owner@example.com', name='Owner', password='password123')
+        project = Project.objects.create(name='P', owner=owner)
+        Membership.objects.create(user=owner, project=project, role='admin')
+        Membership.objects.create(user=user, project=project, role='viewer')
+        task = Task.objects.create(project=project, title='A task', created_by=owner)
+        Comment.objects.create(task=task, author=owner, body='visible to viewer')
+
+        self._login(client)
+
+        read_response = client.get(f'/api/tasks/{task.id}/comments')
+        assert read_response.status_code == 200
+        assert len(read_response.data['comments']) == 1
+
+        write_response = client.post(f'/api/tasks/{task.id}/comments', {'body': 'nope'}, format='json')
+        assert write_response.status_code == 403
+        assert Comment.objects.filter(task=task).count() == 1
+
+    def test_non_member_cannot_read_or_post_comments(self, client, user):
+        owner = User.objects.create_user(email='owner@example.com', name='Owner', password='password123')
+        project = Project.objects.create(name='P', owner=owner)
+        Membership.objects.create(user=owner, project=project, role='admin')
+        task = Task.objects.create(project=project, title='A task', created_by=owner)
+
+        self._login(client)
+
+        assert client.get(f'/api/tasks/{task.id}/comments').status_code == 403
+        assert client.post(f'/api/tasks/{task.id}/comments', {'body': 'nope'}, format='json').status_code == 403
+        assert Comment.objects.filter(task=task).count() == 0
+
+    def test_comments_cannot_be_edited_or_deleted(self, client, user):
+        project = Project.objects.create(name='P', owner=user)
+        Membership.objects.create(user=user, project=project, role='admin')
+        task = Task.objects.create(project=project, title='A task', created_by=user)
+        comment = Comment.objects.create(task=task, author=user, body='original')
+
+        self._login(client)
+
+        # no route exists for mutating a single comment - append-only by design
+        assert client.patch(f'/api/comments/{comment.id}', {'body': 'edited'}, format='json').status_code == 404
+        assert client.delete(f'/api/comments/{comment.id}').status_code == 404
+        comment.refresh_from_db()
+        assert comment.body == 'original'
+
+    def test_empty_comment_body_rejected(self, client, user):
+        project = Project.objects.create(name='P', owner=user)
+        Membership.objects.create(user=user, project=project, role='admin')
+        task = Task.objects.create(project=project, title='A task', created_by=user)
+
+        self._login(client)
+        response = client.post(f'/api/tasks/{task.id}/comments', {'body': '   '}, format='json')
+        assert response.status_code == 400
+        assert Comment.objects.filter(task=task).count() == 0

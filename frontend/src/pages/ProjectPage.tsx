@@ -60,7 +60,7 @@ export default function ProjectPage() {
   const project = data?.project;
   const currentUser = getStoredUser();
   const myRole = project?.memberships.find((m) => m.user.id === currentUser?.id)?.role;
-  const canExport = myRole === "admin" || myRole === "member";
+  const canEditTasks = myRole === "admin" || myRole === "member";
   const tasksByStatus: Record<TaskStatus, ApiTask[]> = {
     todo: [],
     in_progress: [],
@@ -106,7 +106,7 @@ export default function ProjectPage() {
                   owner: {project.owner.name} · {project.memberships.length} members
                 </p>
               </div>
-              {canExport && (
+              {canEditTasks && (
                 <div className="text-right">
                   <button
                     onClick={() => {
@@ -205,6 +205,7 @@ export default function ProjectPage() {
           task={activeTask}
           projectId={id!}
           members={project.memberships}
+          canComment={canEditTasks}
           onClose={() => setActiveTask(null)}
         />
       )}

@@ -1,23 +1,45 @@
 import { useState } from "react";
-import { useMutation, useQueryClient } from "@tanstack/react-query";
+import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import { apiFetch } from "@/lib/api-client";
-import type { ApiTask, ApiProjectMember, TaskStatus } from "@/types";
+import type { ApiTask, ApiProjectMember, ApiComment, TaskStatus } from "@/types";
 import { STATUS_LABELS, STATUS_ORDER } from "@/types";
 
 type Props = {
   task: ApiTask;
   projectId: string;
   members: ApiProjectMember[];
+  canComment: boolean;
   onClose: () => void;
 };
 
-export function TaskDetail({ task, projectId, members, onClose }: Props) {
+export function TaskDetail({ task, projectId, members, canComment, onClose }: Props) {
   const queryClient = useQueryClient();
   const [title, setTitle] = useState(task.title);
   const [description, setDescription] = useState(task.description ?? "");
   const [status, setStatus] = useState<TaskStatus>(task.status);
   const [assigneeId, setAssigneeId] = useState<string>(task.assigneeId ?? "");
   const [error, setError] = useState<string | null>(null);
+  const [newComment, setNewComment] = useState("");
+  const [commentError, setCommentError] = useState<string | null>(null);
+
+  const { data: commentsData, isLoading: commentsLoading } = useQuery({
+    queryKey: ["comments", task.id],
+    queryFn: () => apiFetch<{ comments: ApiComment[] }>(`/api/tasks/${task.id}/comments`),
+  });
+
+  const postComment = useMutation({
+    mutationFn: (body: string) =>
+      apiFetch<{ comment: ApiComment }>(`/api/tasks/${task.id}/comments`, {
+        method: "POST",
+        body: JSON.stringify({ body }),
+      }),
+    onSuccess: () => {
+      setNewComment("");
+      setCommentError(null);
+      queryClient.invalidateQueries({ queryKey: ["comments", task.id] });
+    },
+    onError: (err) => setCommentError(err instanceof Error ? err.message : "failed to post comment"),
+  });
 
   const updateTask = useMutation({
     mutationFn: (input: Partial<ApiTask>) =>
@@ -126,6 +148,62 @@ export function TaskDetail({ task, projectId, members, onClose }: Props) {
             {error}
           </p>
         )}
+
+        <div className="border-t border-border pt-4 mb-4">
+          <h3 className="text-xs font-medium text-muted mb-2">comments</h3>
+
+          {commentsLoading && <p className="text-xs text-muted">loading…</p>}
+
+          <ul className="space-y-2 max-h-40 overflow-y-auto mb-3">
+            {commentsData?.comments.map((c) => (
+              <li key={c.id} className="text-sm bg-bg border border-border rounded-md px-3 py-2">
+                <div className="flex items-baseline justify-between gap-2">
+                  <span className="font-medium">{c.author.name}</span>
+                  <span className="text-xs text-muted">
+                    {new Date(c.created_at).toLocaleString()}
+                  </span>
+                </div>
+                <p className="text-muted mt-0.5 whitespace-pre-wrap">{c.body}</p>
+              </li>
+            ))}
+            {commentsData && commentsData.comments.length === 0 && (
+              <li className="text-xs text-muted">no comments yet</li>
+            )}
+          </ul>
+
+          {canComment ? (
+            <form
+              onSubmit={(e) => {
+                e.preventDefault();
+                if (!newComment.trim()) return;
+                postComment.mutate(newComment.trim());
+              }}
+              className="flex gap-2"
+            >
+              <input
+                type="text"
+                value={newComment}
+                onChange={(e) => setNewComment(e.target.value)}
+                placeholder="add a comment"
+                className="flex-1 rounded-md bg-bg border border-border px-3 py-2 text-sm focus:border-accent focus:outline-none"
+              />
+              <button
+                type="submit"
+                disabled={postComment.isPending}
+                className="bg-accent hover:bg-indigo-500 text-white text-sm font-medium rounded-md px-4 disabled:opacity-50"
+              >
+                post
+              </button>
+            </form>
+          ) : (
+            <p className="text-xs text-muted">viewers can read comments but not post</p>
+          )}
+          {commentError && (
+            <p className="text-sm text-red-400 mt-2" role="alert">
+              {commentError}
+            </p>
+          )}
+        </div>
 
         <div className="flex items-center justify-between gap-3">
           <button
