@@ -1609,4 +1609,17 @@ status:403
 [7m  -H "Authorization: Bearer $DEV_TOKEN"[27m[K[A[2C[27mc[27mu[27mr[27ml[27m [27m-[27ms[27m [27m-[27mw[27m [27m"[27m\[27mn[27ms[27mt[27ma[27mt[27mu[27ms[27m:[27m%[27m{[27mh[27mt[27mt[27mp[27m_[27mc[27mo[27md[27me[27m}[27m\[27mn[27m"[27m [27m"[27mh[27mt[27mt[27mp[27m:[27m/[27m/[27ml[27mo[27mc[27ma[27ml[27mh[27mo[27ms[27mt[27m:[27m8[27m0[27m0[27m0[27m/[27ma[27mp[27mi[27m/[27mt[27ma[27ms[27mk[27ms[27m/[27m$[27mT[27mA[27mS[27mK[27m_[27mI[27mD[27m/[27mc[27mo[27mm[27mm[27me[27mn[27mt[27ms[27m"[27m [27m\[1B[27m [27m [27m-[27mH[27m [27m"[27mA[27mu[27mt[27mh[27mo[27mr[27mi[27mz[27ma[27mt[27mi[27mo[27mn[27m:[27m [27mB[27me[27ma[27mr[27me[27mr[27m [27m$[27mD[27mE[27mV[27m_[27mT[27mO[27mK[27mE[27mN[27m"[?2004l
 {"comments":[{"id":"d3b53668-adc4-4a1f-a6a5-3b30a8b006bf","body":"Kicking off this task.","created_at":"2026-09-13T22:48:02.691601Z","author":{"id":"87d3897f-fd19-4c98-95db-7c432788c879","email":"meera@taskboard.dev","name":"Meera Iyer"}},{"id":"daf69bb9-1926-45bc-986d-b173d736744a","body":"Kicking off this task.","created_at":"2026-09-13T22:48:41.481651Z","author":{"id":"87d3897f-fd19-4c98-95db-7c432788c879","email":"meera@taskboard.dev","name":"Meera Iyer"}},{"id":"99b55a95-732e-468f-9030-b4ea8447b47f","body":"Kicking off this task.","created_at":"2026-09-13T22:49:11.271282Z","author":{"id":"87d3897f-fd19-4c98-95db-7c432788c879","email":"meera@taskboard.dev","name":"Meera Iyer"}},{"id":"ad8a5f31-cc74-43dd-b13e-f7709988ee6b","body":"Kicking off this task.","created_at":"2026-09-13T22:51:36.761137Z","author":{"id":"87d3897f-fd19-4c98-95db-7c432788c879","email":"meera@taskboard.dev","name":"Meera Iyer"}}]}
 status:200
-[1m[7m%[27m[1m[0m                                                                                                                                                     [0m[27m[24m[JAnuj.Agrawal@MB-J9RG45HJ9W q-taskboard % [K[?2004h
+[1m[7m%[27m[1m[0m                                                                                                                                                     [0m[27m[24m[JAnuj.Agrawal@MB-J9RG45HJ9W q-taskboard % [K[?2004hggit commit -m "fixed     added comments thread"[?2004l
+[assignment-completion 78fcc49] added comments thread
+ 10 files changed, 1283 insertions(+), 10 deletions(-)
+ create mode 100644 backend/projects/migrations/0002_comment_and_more.py
+[1m[7m%[27m[1m[0m                                                                                                                                                     [0m[27m[24m[JAnuj.Agrawal@MB-J9RG45HJ9W q-taskboard % [K[?2004hggit push[?2004l
+fatal: The current branch assignment-completion has no upstream branch.
+To push the current branch and set the remote as upstream, use
+
+    git push --set-upstream origin assignment-completion
+
+To have this happen automatically for branches without a tracking
+upstream, see 'push.autoSetupRemote' in 'git help config'.
+
+[1m[7m%[27m[1m[0m                                                                                                                                                     [0m[27m[24m[JAnuj.Agrawal@MB-J9RG45HJ9W q-taskboard % [K[?2004hgit pushcommit -m "added comments thread"[1C[1C[1C[1C[1C[1C[1C[1C" " " " " " " " " " " " " " " r"e"c"r"" o"r"d"i"n"g" "" ."m"d" "f"i"l"e" "w"
