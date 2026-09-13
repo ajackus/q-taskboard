@@ -611,4 +611,10 @@ projects/tests.py::TestTasks::test_viewer_cannot_update_task
 
 -- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
 [33m========================================================== [32m9 passed[0m, [33m[1m18 warnings[0m[33m in 2.74s[0m[33m ===========================================================[0m
+[1m[7m%[27m[1m[0m                                                                                                                                                     [0m[27m[24m[JAnuj.Agrawal@MB-J9RG45HJ9W q-taskboard % [K[?2004h[?2004l
+[1m[7m%[27m[1m[0m                                                                                                                                                     [0m[27m[24m[JAnuj.Agrawal@MB-J9RG45HJ9W q-taskboard % [K[?2004hggit commit -m "fix c issue broken access control"[?2004l
+[assignment-completion 0d2f1e2] fix issue broken access control
+ 4 files changed, 731 insertions(+), 1 deletion(-)
+ create mode 100644 REVIEW.md
+ create mode 100644 terminal_log.txt
 [1m[7m%[27m[1m[0m                                                                                                                                                     [0m[27m[24m[JAnuj.Agrawal@MB-J9RG45HJ9W q-taskboard % [K[?2004h

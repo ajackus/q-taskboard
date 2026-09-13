@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { Link, useNavigate, useParams } from "react-router-dom";
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
-import { apiFetch, getToken } from "@/lib/api-client";
+import { apiFetch, getToken, getStoredUser } from "@/lib/api-client";
 import { Header } from "@/components/Header";
 import { StatusColumn } from "@/components/StatusColumn";
 import { TaskDetail } from "@/components/TaskDetail";
@@ -40,7 +40,27 @@ export default function ProjectPage() {
     onError: (err) => setError(err instanceof Error ? err.message : "create failed"),
   });
 
+  const [exportResult, setExportResult] = useState<string | null>(null);
+  const exportToAirtable = useMutation({
+    mutationFn: () =>
+      apiFetch<{ exported: number; failed: number; errors: string[] }>(
+        `/api/projects/${id}/export`,
+        { method: "POST" }
+      ),
+    onSuccess: (result) => {
+      setExportResult(
+        result.failed > 0
+          ? `Exported ${result.exported}, ${result.failed} failed: ${result.errors.join("; ")}`
+          : `Exported ${result.exported} task(s) to Airtable.`
+      );
+    },
+    onError: (err) => setExportResult(err instanceof Error ? err.message : "export failed"),
+  });
+
   const project = data?.project;
+  const currentUser = getStoredUser();
+  const myRole = project?.memberships.find((m) => m.user.id === currentUser?.id)?.role;
+  const canExport = myRole === "admin" || myRole === "member";
   const tasksByStatus: Record<TaskStatus, ApiTask[]> = {
     todo: [],
     in_progress: [],
@@ -86,6 +106,23 @@ export default function ProjectPage() {
                   owner: {project.owner.name} · {project.memberships.length} members
                 </p>
               </div>
+              {canExport && (
+                <div className="text-right">
+                  <button
+                    onClick={() => {
+                      setExportResult(null);
+                      exportToAirtable.mutate();
+                    }}
+                    disabled={exportToAirtable.isPending}
+                    className="text-sm px-4 py-2 rounded-md border border-border hover:border-muted disabled:opacity-50"
+                  >
+                    {exportToAirtable.isPending ? "exporting…" : "export to Airtable"}
+                  </button>
+                  {exportResult && (
+                    <p className="text-xs text-muted mt-2 max-w-xs">{exportResult}</p>
+                  )}
+                </div>
+              )}
             </div>
 
             <section className="bg-surface border border-border rounded-lg p-4 mb-6">
