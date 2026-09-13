@@ -1,0 +1,614 @@
+Script started on Mon Sep 14 03:24:00 2026
+Now using node v18.17.0 (npm v9.6.7)
+[1m[7m%[27m[1m[0m                                                                                                                                                     [0m[27m[24m[JAnuj.Agrawal@MB-J9RG45HJ9W q-taskboard % [K[?2004hddon cker compose up --build -d[?2004l
+[1A[1B[0G[?25l
+[?25h[1A[0G[?25l
+[?25h[1A[0G[?25l[+] Building 0.0s (0/1)                                                                                                                              
+ => [internal] load local bake definitions                                                                                                      0.0s
+[?25h[1A[1A[0G[?25l[+] Building 0.2s (1/1)                                                                                                                              
+[34m => [internal] load local bake definitions                                                                                                      0.0s
+[0m[34m => => reading from stdin 1.07kB                                                                                                                0.0s
+[0m[?25h[1A[1A[1A[0G[?25l[+] Building 0.3s (1/1)                                                                                                                              
+[34m => [internal] load local bake definitions                                                                                                      0.0s
+[0m[34m => => reading from stdin 1.07kB                                                                                                                0.0s
+[0m[?25h[1A[1A[1A[0G[?25l[+] Building 0.5s (1/1)                                                                                                                              
+[34m => [internal] load local bake definitions                                                                                                      0.0s
+[0m[34m => => reading from stdin 1.07kB                                                                                                                0.0s
+[0m[?25h[1A[1A[1A[0G[?25l[+] Building 0.6s (1/1)                                                                                                                              
+[34m => [internal] load local bake definitions                                                                                                      0.0s
+[0m[34m => => reading from stdin 1.07kB                                                                                                                0.0s
+[0m[?25h[1A[1A[1A[0G[?25l[+] Building 0.7s (1/2)                                                                                                                              
+[34m => [internal] load local bake definitions                                                                                                      0.0s
+[0m[34m => => reading from stdin 1.07kB                                                                                                                0.0s
+[0m[?25h[1A[1A[1A[0G[?25l[+] Building 0.9s (3/5)                                                                                                                              
+[34m => [internal] load local bake definitions                                                                                                      0.0s
+[0m[34m => => reading from stdin 1.07kB                                                                                                                0.0s
+[0m[34m => [frontend internal] load build definition from Dockerfile                                                                                   0.0s
+[0m[34m => => transferring dockerfile: 214B                                                                                                            0.0s
+[0m[34m => [backend internal] load build definition from Dockerfile                                                                                    0.0s
+[0m[34m => => transferring dockerfile: 364B                                                                                                            0.0s
+[0m => [frontend internal] load metadata for docker.io/library/node:20-bookworm-slim                                                               0.2s
+ => [backend internal] load metadata for docker.io/library/python:3.12-slim                                                                     0.2s
+[?25h[1A[1A[1A[1A[1A[1A[1A[1A[1A[0G[?25l[+] Building 1.0s (3/5)                                                                                                                              
+[34m => [internal] load local bake definitions                                                                                                      0.0s
+[0m[34m => => reading from stdin 1.07kB                                                                                                                0.0s
+[0m[34m => [frontend internal] load build definition from Dockerfile                                                                                   0.0s
+[0m[34m => => transferring dockerfile: 214B                                                                                                            0.0s
+[0m[34m => [backend internal] load build definition from Dockerfile                                                                                    0.0s
+[0m[34m => => transferring dockerfile: 364B                                                                                                            0.0s
+[0m => [frontend internal] load metadata for docker.io/library/node:20-bookworm-slim                                                               0.3s
+ => [backend internal] load metadata for docker.io/library/python:3.12-slim                                                                     0.3s
+[?25h[1A[1A[1A[1A[1A[1A[1A[1A[1A[0G[?25l[+] Building 1.2s (3/5)                                                                                                                              
+[34m => [internal] load local bake definitions                                                                                                      0.0s
+[0m[34m => => reading from stdin 1.07kB                                                                                                                0.0s
+[0m[34m => [frontend internal] load build definition from Dockerfile                                                                                   0.0s
+[0m[34m => => transferring dockerfile: 214B                                                                                                            0.0s
+[0m[34m => [backend internal] load build definition from Dockerfile                                                                                    0.0s
+[0m[34m => => transferring dockerfile: 364B                                                                                                            0.0s
+[0m => [frontend internal] load metadata for docker.io/library/node:20-bookworm-slim                                                               0.5s
+ => [backend internal] load metadata for docker.io/library/python:3.12-slim                                                                     0.5s
+[?25h[1A[1A[1A[1A[1A[1A[1A[1A[1A[0G[?25l[+] Building 1.3s (3/5)                                                                                                                              
+[34m => [internal] load local bake definitions                                                                                                      0.0s
+[0m[34m => => reading from stdin 1.07kB                                                                                                                0.0s
+[0m[34m => [frontend internal] load build definition from Dockerfile                                                                                   0.0s
+[0m[34m => => transferring dockerfile: 214B                                                                                                            0.0s
+[0m[34m => [backend internal] load build definition from Dockerfile                                                                                    0.0s
+[0m[34m => => transferring dockerfile: 364B                                                                                                            0.0s
+[0m => [frontend internal] load metadata for docker.io/library/node:20-bookworm-slim                                                               0.6s
+ => [backend internal] load metadata for docker.io/library/python:3.12-slim                                                                     0.6s
+[?25h[1A[1A[1A[1A[1A[1A[1A[1A[1A[0G[?25l[+] Building 1.5s (3/5)                                                                                                                              
+[34m => [internal] load local bake definitions                                                                                                      0.0s
+[0m[34m => => reading from stdin 1.07kB                                                                                                                0.0s
+[0m[34m => [frontend internal] load build definition from Dockerfile                                                                                   0.0s
+[0m[34m => => transferring dockerfile: 214B                                                                                                            0.0s
+[0m[34m => [backend internal] load build definition from Dockerfile                                                                                    0.0s
+[0m[34m => => transferring dockerfile: 364B                                                                                                            0.0s
+[0m => [frontend internal] load metadata for docker.io/library/node:20-bookworm-slim                                                               0.8s
+ => [backend internal] load metadata for docker.io/library/python:3.12-slim                                                                     0.8s
+[?25h[1A[1A[1A[1A[1A[1A[1A[1A[1A[0G[?25l[+] Building 1.6s (3/5)                                                                                                                              
+[34m => [internal] load local bake definitions                                                                                                      0.0s
+[0m[34m => => reading from stdin 1.07kB                                                                                                                0.0s
+[0m[34m => [frontend internal] load build definition from Dockerfile                                                                                   0.0s
+[0m[34m => => transferring dockerfile: 214B                                                                                                            0.0s
+[0m[34m => [backend internal] load build definition from Dockerfile                                                                                    0.0s
+[0m[34m => => transferring dockerfile: 364B                                                                                                            0.0s
+[0m => [frontend internal] load metadata for docker.io/library/node:20-bookworm-slim                                                               0.9s
+ => [backend internal] load metadata for docker.io/library/python:3.12-slim                                                                     0.9s
+[?25h[1A[1A[1A[1A[1A[1A[1A[1A[1A[0G[?25l[+] Building 1.8s (3/5)                                                                                                                              
+[34m => [internal] load local bake definitions                                                                                                      0.0s
+[0m[34m => => reading from stdin 1.07kB                                                                                                                0.0s
+[0m[34m => [frontend internal] load build definition from Dockerfile                                                                                   0.0s
+[0m[34m => => transferring dockerfile: 214B                                                                                                            0.0s
+[0m[34m => [backend internal] load build definition from Dockerfile                                                                                    0.0s
+[0m[34m => => transferring dockerfile: 364B                                                                                                            0.0s
+[0m => [frontend internal] load metadata for docker.io/library/node:20-bookworm-slim                                                               1.1s
+ => [backend internal] load metadata for docker.io/library/python:3.12-slim                                                                     1.1s
+[?25h[1A[1A[1A[1A[1A[1A[1A[1A[1A[0G[?25l[+] Building 1.9s (3/5)                                                                                                                              
+[34m => [internal] load local bake definitions                                                                                                      0.0s
+[0m[34m => => reading from stdin 1.07kB                                                                                                                0.0s
+[0m[34m => [frontend internal] load build definition from Dockerfile                                                                                   0.0s
+[0m[34m => => transferring dockerfile: 214B                                                                                                            0.0s
+[0m[34m => [backend internal] load build definition from Dockerfile                                                                                    0.0s
+[0m[34m => => transferring dockerfile: 364B                                                                                                            0.0s
+[0m => [frontend internal] load metadata for docker.io/library/node:20-bookworm-slim                                                               1.2s
+ => [backend internal] load metadata for docker.io/library/python:3.12-slim                                                                     1.2s
+[?25h[1A[1A[1A[1A[1A[1A[1A[1A[1A[0G[?25l[+] Building 2.1s (3/5)                                                                                                                              
+[34m => [internal] load local bake definitions                                                                                                      0.0s
+[0m[34m => => reading from stdin 1.07kB                                                                                                                0.0s
+[0m[34m => [frontend internal] load build definition from Dockerfile                                                                                   0.0s
+[0m[34m => => transferring dockerfile: 214B                                                                                                            0.0s
+[0m[34m => [backend internal] load build definition from Dockerfile                                                                                    0.0s
+[0m[34m => => transferring dockerfile: 364B                                                                                                            0.0s
+[0m => [frontend internal] load metadata for docker.io/library/node:20-bookworm-slim                                                               1.4s
+ => [backend internal] load metadata for docker.io/library/python:3.12-slim                                                                     1.4s
+[?25h[1A[1A[1A[1A[1A[1A[1A[1A[1A[0G[?25l[+] Building 2.2s (3/5)                                                                                                                              
+[34m => [internal] load local bake definitions                                                                                                      0.0s
+[0m[34m => => reading from stdin 1.07kB                                                                                                                0.0s
+[0m[34m => [frontend internal] load build definition from Dockerfile                                                                                   0.0s
+[0m[34m => => transferring dockerfile: 214B                                                                                                            0.0s
+[0m[34m => [backend internal] load build definition from Dockerfile                                                                                    0.0s
+[0m[34m => => transferring dockerfile: 364B                                                                                                            0.0s
+[0m => [frontend internal] load metadata for docker.io/library/node:20-bookworm-slim                                                               1.5s
+ => [backend internal] load metadata for docker.io/library/python:3.12-slim                                                                     1.5s
+[?25h[1A[1A[1A[1A[1A[1A[1A[1A[1A[0G[?25l[+] Building 2.4s (3/5)                                                                                                                              
+[34m => [internal] load local bake definitions                                                                                                      0.0s
+[0m[34m => => reading from stdin 1.07kB                                                                                                                0.0s
+[0m[34m => [frontend internal] load build definition from Dockerfile                                                                                   0.0s
+[0m[34m => => transferring dockerfile: 214B                                                                                                            0.0s
+[0m[34m => [backend internal] load build definition from Dockerfile                                                                                    0.0s
+[0m[34m => => transferring dockerfile: 364B                                                                                                            0.0s
+[0m => [frontend internal] load metadata for docker.io/library/node:20-bookworm-slim                                                               1.7s
+ => [backend internal] load metadata for docker.io/library/python:3.12-slim                                                                     1.7s
+[?25h[1A[1A[1A[1A[1A[1A[1A[1A[1A[0G[?25l[+] Building 2.5s (3/5)                                                                                                                              
+[34m => [internal] load local bake definitions                                                                                                      0.0s
+[0m[34m => => reading from stdin 1.07kB                                                                                                                0.0s
+[0m[34m => [frontend internal] load build definition from Dockerfile                                                                                   0.0s
+[0m[34m => => transferring dockerfile: 214B                                                                                                            0.0s
+[0m[34m => [backend internal] load build definition from Dockerfile                                                                                    0.0s
+[0m[34m => => transferring dockerfile: 364B                                                                                                            0.0s
+[0m => [frontend internal] load metadata for docker.io/library/node:20-bookworm-slim                                                               1.8s
+ => [backend internal] load metadata for docker.io/library/python:3.12-slim                                                                     1.8s
+[?25h[1A[1A[1A[1A[1A[1A[1A[1A[1A[0G[?25l[+] Building 2.7s (3/5)                                                                                                                              
+[34m => [internal] load local bake definitions                                                                                                      0.0s
+[0m[34m => => reading from stdin 1.07kB                                                                                                                0.0s
+[0m[34m => [frontend internal] load build definition from Dockerfile                                                                                   0.0s
+[0m[34m => => transferring dockerfile: 214B                                                                                                            0.0s
+[0m[34m => [backend internal] load build definition from Dockerfile                                                                                    0.0s
+[0m[34m => => transferring dockerfile: 364B                                                                                                            0.0s
+[0m => [frontend internal] load metadata for docker.io/library/node:20-bookworm-slim                                                               2.0s
+ => [backend internal] load metadata for docker.io/library/python:3.12-slim                                                                     2.0s
+[?25h[1A[1A[1A[1A[1A[1A[1A[1A[1A[0G[?25l[+] Building 2.8s (3/5)                                                                                                                              
+[34m => [internal] load local bake definitions                                                                                                      0.0s
+[0m[34m => => reading from stdin 1.07kB                                                                                                                0.0s
+[0m[34m => [frontend internal] load build definition from Dockerfile                                                                                   0.0s
+[0m[34m => => transferring dockerfile: 214B                                                                                                            0.0s
+[0m[34m => [backend internal] load build definition from Dockerfile                                                                                    0.0s
+[0m[34m => => transferring dockerfile: 364B                                                                                                            0.0s
+[0m => [frontend internal] load metadata for docker.io/library/node:20-bookworm-slim                                                               2.1s
+ => [backend internal] load metadata for docker.io/library/python:3.12-slim                                                                     2.1s
+[?25h[1A[1A[1A[1A[1A[1A[1A[1A[1A[0G[?25l[+] Building 3.0s (3/5)                                                                                                                              
+[34m => [internal] load local bake definitions                                                                                                      0.0s
+[0m[34m => => reading from stdin 1.07kB                                                                                                                0.0s
+[0m[34m => [frontend internal] load build definition from Dockerfile                                                                                   0.0s
+[0m[34m => => transferring dockerfile: 214B                                                                                                            0.0s
+[0m[34m => [backend internal] load build definition from Dockerfile                                                                                    0.0s
+[0m[34m => => transferring dockerfile: 364B                                                                                                            0.0s
+[0m => [frontend internal] load metadata for docker.io/library/node:20-bookworm-slim                                                               2.3s
+ => [backend internal] load metadata for docker.io/library/python:3.12-slim                                                                     2.3s
+[?25h[1A[1A[1A[1A[1A[1A[1A[1A[1A[0G[?25l[+] Building 3.0s (4/5)                                                                                                                              
+[34m => [internal] load local bake definitions                                                                                                      0.0s
+[0m[34m => => reading from stdin 1.07kB                                                                                                                0.0s
+[0m[34m => [frontend internal] load build definition from Dockerfile                                                                                   0.0s
+[0m[34m => => transferring dockerfile: 214B                                                                                                            0.0s
+[0m[34m => [backend internal] load build definition from Dockerfile                                                                                    0.0s
+[0m[34m => => transferring dockerfile: 364B                                                                                                            0.0s
+[0m[34m => [frontend internal] load metadata for docker.io/library/node:20-bookworm-slim                                                               2.3s
+[0m => [backend internal] load metadata for docker.io/library/python:3.12-slim                                                                     2.3s
+[?25h[1A[1A[1A[1A[1A[1A[1A[1A[1A[0G[?25l[+] Building 3.1s (22/23)                                                                                                                            
+[34m => => exporting config sha256:eed8b6c5263abeb95a6f54164ad6b1e9e702286f68dfc850fb58d45d9fffcf02                                                 0.0s
+[0m[34m => => exporting attestation manifest sha256:7b84f5f0fcacc2d34bd93488dbb5314d5c5056d8995adc4fbbddee1d1223c731                                   0.0s
+[0m[34m => => exporting manifest list sha256:22830c98b4ae7cf5e007fbe864adb105f57cb678d5482f5f616e8178ffdeb88b                                          0.0s
+[0m[34m => => naming to docker.io/library/q-taskboard-frontend:latest                                                                                  0.0s
+[0m[34m => => unpacking to docker.io/library/q-taskboard-frontend:latest                                                                               0.0s
+[0m[34m => CACHED [backend 2/6] RUN apt-get update -qq &&     apt-get install -y --no-install-recommends libpq-dev gcc curl &&     rm -rf /var/lib/ap  0.0s
+[0m[34m => CACHED [backend 3/6] WORKDIR /app                                                                                                           0.0s
+[0m[34m => CACHED [backend 4/6] COPY requirements.txt .                                                                                                0.0s
+[0m[34m => CACHED [backend 5/6] RUN pip install --no-cache-dir -r requirements.txt                                                                     0.0s
+[0m[34m => CACHED [backend 6/6] COPY . .                                                                                                               0.0s
+[0m[34m => [backend] exporting to image                                                                                                                0.0s
+[0m[34m => => exporting layers                                                                                                                         0.0s
+[0m[34m => => exporting manifest sha256:616995f3b529eeaf6ec6efe40e5d948d9aa666d494f3369f6f9398abc484a4c5                                               0.0s
+[0m[34m => => exporting config sha256:f79ce2de61346529e6e999df8d1307ea778b292677f85e9f061eed88d460581d                                                 0.0s
+[0m[34m => => exporting attestation manifest sha256:adfce14d5556f42840687ddca6e9eedcbb52b31ded3baefc0031a420d452576e                                   0.0s
+[0m[34m => => exporting manifest list sha256:981a9296ccd6b41550a364b133506131753a4eeb35fe0675374253cd58493279                                          0.0s
+[0m[34m => => naming to docker.io/library/q-taskboard-backend:latest                                                                                   0.0s
+[0m[34m => => unpacking to docker.io/library/q-taskboard-backend:latest                                                                                0.0s
+[0m => [frontend] resolving provenance for metadata file                                                                                           0.0s
+[?25h[1A[1A[1A[1A[1A[1A[1A[1A[1A[1A[1A[1A[1A[1A[1A[1A[1A[1A[1A[1A[0G[?25l[+] Building 3.1s (24/24) FINISHED                                                                                                                   
+[34m => [internal] load local bake definitions                                                                                                      0.0s
+[0m[34m => => reading from stdin 1.07kB                                                                                                                0.0s
+[0m[34m => [frontend internal] load build definition from Dockerfile                                                                                   0.0s
+[0m[34m => => transferring dockerfile: 214B                                                                                                            0.0s
+[0m[34m => [backend internal] load build definition from Dockerfile                                                                                    0.0s
+[0m[34m => => transferring dockerfile: 364B                                                                                                            0.0s
+[0m[34m => [frontend internal] load metadata for docker.io/library/node:20-bookworm-slim                                                               2.3s
+[0m[34m => [backend internal] load metadata for docker.io/library/python:3.12-slim                                                                     2.3s
+[0m[34m => [frontend internal] load .dockerignore                                                                                                      0.0s
+[0m[34m => => transferring context: 2B                                                                                                                 0.0s
+[0m[34m => [backend internal] load .dockerignore                                                                                                       0.0s
+[0m[34m => => transferring context: 2B                                                                                                                 0.0s
+[0m[34m => [frontend 1/5] FROM docker.io/library/node:20-bookworm-slim@sha256:2cf067cfed83d5ea958367df9f966191a942351a2df77d6f0193e162b5febfc0         0.0s
+[0m[34m => => resolve docker.io/library/node:20-bookworm-slim@sha256:2cf067cfed83d5ea958367df9f966191a942351a2df77d6f0193e162b5febfc0                  0.0s
+[0m[34m => [frontend internal] load build context                                                                                                      0.0s
+[0m[34m => => transferring context: 33.70kB                                                                                                            0.0s
+[0m[34m => [backend internal] load build context                                                                                                       0.0s
+[0m[34m => => transferring context: 40.45kB                                                                                                            0.0s
+[0m[34m => [backend 1/6] FROM docker.io/library/python:3.12-slim@sha256:78387bc3881b8273120a12ebe6c1ab22b018ccc2c9adf565ae1ac9b536e184ea               0.0s
+[0m[34m => => resolve docker.io/library/python:3.12-slim@sha256:78387bc3881b8273120a12ebe6c1ab22b018ccc2c9adf565ae1ac9b536e184ea                       0.0s
+[0m[34m => CACHED [frontend 2/5] WORKDIR /app                                                                                                          0.0s
+[0m[34m => CACHED [frontend 3/5] COPY package*.json ./                                                                                                 0.0s
+[0m[34m => CACHED [frontend 4/5] RUN npm install                                                                                                       0.0s
+[0m[34m => CACHED [frontend 5/5] COPY . .                                                                                                              0.0s
+[0m[34m => [frontend] exporting to image                                                                                                               0.0s
+[0m[34m => => exporting layers                                                                                                                         0.0s
+[0m[34m => => exporting manifest sha256:3bd9db7b4302338d74ffcd93b88c2f170255e06bb15521c698fac9d1f9c9a203                                               0.0s
+[0m[34m => => exporting config sha256:eed8b6c5263abeb95a6f54164ad6b1e9e702286f68dfc850fb58d45d9fffcf02                                                 0.0s
+[0m[34m => => exporting attestation manifest sha256:7b84f5f0fcacc2d34bd93488dbb5314d5c5056d8995adc4fbbddee1d1223c731                                   0.0s
+[0m[34m => => exporting manifest list sha256:22830c98b4ae7cf5e007fbe864adb105f57cb678d5482f5f616e8178ffdeb88b                                          0.0s
+[0m[34m => => naming to docker.io/library/q-taskboard-frontend:latest                                                                                  0.0s
+[0m[34m => => unpacking to docker.io/library/q-taskboard-frontend:latest                                                                               0.0s
+[0m[34m => CACHED [backend 2/6] RUN apt-get update -qq &&     apt-get install -y --no-install-recommends libpq-dev gcc curl &&     rm -rf /var/lib/ap  0.0s
+[0m[34m => CACHED [backend 3/6] WORKDIR /app                                                                                                           0.0s
+[0m[34m => CACHED [backend 4/6] COPY requirements.txt .                                                                                                0.0s
+[0m[34m => CACHED [backend 5/6] RUN pip install --no-cache-dir -r requirements.txt                                                                     0.0s
+[0m[34m => CACHED [backend 6/6] COPY . .                                                                                                               0.0s
+[0m[34m => [backend] exporting to image                                                                                                                0.0s
+[0m[34m => => exporting layers                                                                                                                         0.0s
+[0m[34m => => exporting manifest sha256:616995f3b529eeaf6ec6efe40e5d948d9aa666d494f3369f6f9398abc484a4c5                                               0.0s
+[0m[34m => => exporting config sha256:f79ce2de61346529e6e999df8d1307ea778b292677f85e9f061eed88d460581d                                                 0.0s
+[0m[34m => => exporting attestation manifest sha256:adfce14d5556f42840687ddca6e9eedcbb52b31ded3baefc0031a420d452576e                                   0.0s
+[0m[34m => => exporting manifest list sha256:981a9296ccd6b41550a364b133506131753a4eeb35fe0675374253cd58493279                                          0.0s
+[0m[34m => => naming to docker.io/library/q-taskboard-backend:latest                                                                                   0.0s
+[0m[34m => => unpacking to docker.io/library/q-taskboard-backend:latest                                                                                0.0s
+[0m[34m => [frontend] resolving provenance for metadata file                                                                                           0.0s
+[0m[34m => [backend] resolving provenance for metadata file                                                                                            0.0s
+[0m[?25h[?25l[0G[+] up 4/5
+ [32m✔[0m Image q-taskboard-backend        [32mBuilt[0m                                                                                                        [34m3.6s[0m
+ [32m✔[0m Image q-taskboard-frontend       [32mBuilt[0m                                                                                                        [34m3.6s[0m
+ [32m✔[0m Container q-taskboard-db-1       [32mRunning[0m                                                                                                      [34m0.0s[0m
+ [32m✔[0m Container q-taskboard-backend-1  [32mRecreated[0m                                                                                                    [34m0.1s[0m
+ [33m⠋[0m Container q-taskboard-frontend-1 Recreate                                                                                                     [34m0.0s[0m
+[?25h[?25l[6A[0G[+] up 4/5
+ [32m✔[0m Image q-taskboard-backend        [32mBuilt[0m                                                                                                        [34m3.6s[0m
+ [32m✔[0m Image q-taskboard-frontend       [32mBuilt[0m                                                                                                        [34m3.6s[0m
+ [32m✔[0m Container q-taskboard-db-1       [32mRunning[0m                                                                                                      [34m0.0s[0m
+ [32m✔[0m Container q-taskboard-backend-1  [32mRecreated[0m                                                                                                    [34m0.1s[0m
+ [33m⠙[0m Container q-taskboard-frontend-1 Recreate                                                                                                     [34m0.1s[0m
+[?25h[?25l[6A[0G[+] up 4/5
+ [32m✔[0m Image q-taskboard-backend        [32mBuilt[0m                                                                                                        [34m3.6s[0m
+ [32m✔[0m Image q-taskboard-frontend       [32mBuilt[0m                                                                                                        [34m3.6s[0m
+ [32m✔[0m Container q-taskboard-db-1       [32mRunning[0m                                                                                                      [34m0.0s[0m
+ [32m✔[0m Container q-taskboard-backend-1  [32mRecreated[0m                                                                                                    [34m0.1s[0m
+ [33m⠹[0m Container q-taskboard-frontend-1 Recreate                                                                                                     [34m0.2s[0m
+[?25h[?25l[6A[0G[+] up 4/5
+ [32m✔[0m Image q-taskboard-backend        [32mBuilt[0m                                                                                                        [34m3.6s[0m
+ [32m✔[0m Image q-taskboard-frontend       [32mBuilt[0m                                                                                                        [34m3.6s[0m
+ [32m✔[0m Container q-taskboard-db-1       [32mRunning[0m                                                                                                      [34m0.0s[0m
+ [32m✔[0m Container q-taskboard-backend-1  [32mRecreated[0m                                                                                                    [34m0.1s[0m
+ [33m⠸[0m Container q-taskboard-frontend-1 Recreate                                                                                                     [34m0.3s[0m
+[?25h[?25l[6A[0G[+] up 4/5
+ [32m✔[0m Image q-taskboard-backend        [32mBuilt[0m                                                                                                        [34m3.6s[0m
+ [32m✔[0m Image q-taskboard-frontend       [32mBuilt[0m                                                                                                        [34m3.6s[0m
+ [32m✔[0m Container q-taskboard-db-1       [32mRunning[0m                                                                                                      [34m0.0s[0m
+ [32m✔[0m Container q-taskboard-backend-1  [32mRecreated[0m                                                                                                    [34m0.1s[0m
+ [33m⠼[0m Container q-taskboard-frontend-1 Recreate                                                                                                     [34m0.4s[0m
+[?25h[?25l[6A[0G[+] up 4/5
+ [32m✔[0m Image q-taskboard-backend        [32mBuilt[0m                                                                                                        [34m3.6s[0m
+ [32m✔[0m Image q-taskboard-frontend       [32mBuilt[0m                                                                                                        [34m3.6s[0m
+ [32m✔[0m Container q-taskboard-db-1       [32mRunning[0m                                                                                                      [34m0.0s[0m
+ [32m✔[0m Container q-taskboard-backend-1  [32mRecreated[0m                                                                                                    [34m0.1s[0m
+ [33m⠴[0m Container q-taskboard-frontend-1 Recreate                                                                                                     [34m0.5s[0m
+[?25h[?25l[6A[0G[+] up 4/5
+ [32m✔[0m Image q-taskboard-backend        [32mBuilt[0m                                                                                                        [34m3.6s[0m
+ [32m✔[0m Image q-taskboard-frontend       [32mBuilt[0m                                                                                                        [34m3.6s[0m
+ [32m✔[0m Container q-taskboard-db-1       [32mRunning[0m                                                                                                      [34m0.0s[0m
+ [32m✔[0m Container q-taskboard-backend-1  [32mRecreated[0m                                                                                                    [34m0.1s[0m
+ [33m⠦[0m Container q-taskboard-frontend-1 Recreate                                                                                                     [34m0.6s[0m
+[?25h[?25l[6A[0G[+] up 5/5
+ [32m✔[0m Image q-taskboard-backend        [32mBuilt[0m                                                                                                        [34m3.6s[0m
+ [32m✔[0m Image q-taskboard-frontend       [32mBuilt[0m                                                                                                        [34m3.6s[0m
+ [32m✔[0m Container q-taskboard-db-1       [32mRunning[0m                                                                                                      [34m0.0s[0m
+ [32m✔[0m Container q-taskboard-backend-1  [32mRecreated[0m                                                                                                    [34m0.1s[0m
+ [32m✔[0m Container q-taskboard-frontend-1 [32mRecreated[0m                                                                                                    [34m0.7s[0m
+[?25h[?25l[6A[0G[+] up 4/5
+ [32m✔[0m Image q-taskboard-backend        [32mBuilt[0m                                                                                                        [34m3.6s[0m
+ [32m✔[0m Image q-taskboard-frontend       [32mBuilt[0m                                                                                                        [34m3.6s[0m
+ [32m✔[0m Container q-taskboard-db-1       [32mRunning[0m                                                                                                      [34m0.0s[0m
+ [32m✔[0m Container q-taskboard-backend-1  [32mStarted[0m                                                                                                      [34m0.8s[0m
+ [33m⠧[0m Container q-taskboard-frontend-1 Starting                                                                                                     [34m0.8s[0m
+[?25h[?25l[6A[0G[+] up 5/5
+ [32m✔[0m Image q-taskboard-backend        [32mBuilt[0m                                                                                                        [34m3.6s[0m
+ [32m✔[0m Image q-taskboard-frontend       [32mBuilt[0m                                                                                                        [34m3.6s[0m
+ [32m✔[0m Container q-taskboard-db-1       [32mRunning[0m                                                                                                      [34m0.0s[0m
+ [32m✔[0m Container q-taskboard-backend-1  [32mStarted[0m                                                                                                      [34m0.8s[0m
+ [32m✔[0m Container q-taskboard-frontend-1 [32mStarted[0m                                                                                                      [34m0.9s[0m
+[?25h[1m[7m%[27m[1m[0m                                                                                                                                                     [0m[27m[24m[JAnuj.Agrawal@MB-J9RG45HJ9W q-taskboard % [K[?2004h[7mdocker-compose exec backend python manage.py migrate[27m
+[K[A[41C[27md[27mo[27mc[27mk[27me[27mr[27m-[27mc[27mo[27mm[27mp[27mo[27ms[27me[27m [27me[27mx[27me[27mc[27m [27mb[27ma[27mc[27mk[27me[27mn[27md[27m [27mp[27my[27mt[27mh[27mo[27mn[27m [27mm[27ma[27mn[27ma[27mg[27me[27m.[27mp[27my[27m [27mm[27mi[27mg[27mr[27ma[27mt[27me[1B[K[A[93C[?2004l[1B
+[36;1mOperations to perform:[0m
+[1m  Apply all migrations: [0mauth, contenttypes, projects, users
+[36;1mRunning migrations:[0m
+  No migrations to apply.
+[31m  Your models in app(s): 'projects' have changes that are not yet reflected in a migration, and so won't be applied.[0m
+[31m  Run 'manage.py makemigrations' to make new migrations, and then re-run 'manage.py migrate' to apply them.[0m
+[1m[7m%[27m[1m[0m                                                                                                                                                     [0m[27m[24m[JAnuj.Agrawal@MB-J9RG45HJ9W q-taskboard % [K[?2004h[7mdocker-compose exec backend python manage.py seed[27m
+[K[A[41C[27md[27mo[27mc[27mk[27me[27mr[27m-[27mc[27mo[27mm[27mp[27mo[27ms[27me[27m [27me[27mx[27me[27mc[27m [27mb[27ma[27mc[27mk[27me[27mn[27md[27m [27mp[27my[27mt[27mh[27mo[27mn[27m [27mm[27ma[27mn[27ma[27mg[27me[27m.[27mp[27my[27m [27ms[27me[27me[27md[1B[K[A[90C[?2004l[1B
+seeding...
+[32;1mseed complete.[0m
+login with any of these (password: password123):
+  meera@taskboard.dev   — admin on Q3 Launch, Internal Tools
+  arjun@taskboard.dev   — admin on Onboarding, member on Q3 Launch
+  kavya@example.com     — member on Q3 Launch
+  dev@example.com       — viewer on Q3 Launch
+  lina@example.com      — member on Onboarding
+[1m[7m%[27m[1m[0m                                                                                                                                                     [0m[27m[24m[JAnuj.Agrawal@MB-J9RG45HJ9W q-taskboard % [K[?2004h[7mdocker-compose exec backend python -m pytest[27m[44D[27md[27mo[27mc[27mk[27me[27mr[27m-[27mc[27mo[27mm[27mp[27mo[27ms[27me[27m [27me[27mx[27me[27mc[27m [27mb[27ma[27mc[27mk[27me[27mn[27md[27m [27mp[27my[27mt[27mh[27mo[27mn[27m [27m-[27mm[27m [27mp[27my[27mt[27me[27ms[27mt[?2004l
+[1m================================================================ test session starts ================================================================[0m
+platform linux -- Python 3.12.14, pytest-8.4.2, pluggy-1.6.0
+django: version: 5.2.17, settings: taskboard.settings (from ini)
+rootdir: /app
+configfile: pytest.ini
+plugins: django-4.14.0
+[1mcollecting ... [0m[1mcollected 15 items                                                                                                                                  [0m
+
+projects/tests.py [32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[33m                                                                                                                     [ 46%][0m
+users/tests.py [32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[33m                                                                                                                       [100%][0m
+
+[33m================================================================= warnings summary ==================================================================[0m
+projects/tests.py::TestProjects::test_create_project
+projects/tests.py::TestProjects::test_list_only_returns_member_projects
+projects/tests.py::TestProjects::test_get_project_detail
+projects/tests.py::TestProjects::test_non_member_cannot_view_project
+projects/tests.py::TestTasks::test_create_task
+projects/tests.py::TestTasks::test_viewers_cannot_create_tasks
+projects/tests.py::TestTasks::test_delete_task_requires_membership
+users/tests.py::TestRegister::test_creates_user_and_returns_token
+users/tests.py::TestLogin::test_returns_token_on_valid_credentials
+  /usr/local/lib/python3.12/site-packages/jwt/api_jwt.py:147: InsecureKeyLengthWarning: The HMAC key is 20 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+    return self._jws.encode(
+
+projects/tests.py::TestProjects::test_create_project
+projects/tests.py::TestProjects::test_list_only_returns_member_projects
+projects/tests.py::TestProjects::test_get_project_detail
+projects/tests.py::TestProjects::test_non_member_cannot_view_project
+projects/tests.py::TestTasks::test_create_task
+projects/tests.py::TestTasks::test_viewers_cannot_create_tasks
+projects/tests.py::TestTasks::test_delete_task_requires_membership
+  /usr/local/lib/python3.12/site-packages/jwt/api_jwt.py:368: InsecureKeyLengthWarning: The HMAC key is 20 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+    decoded = self.decode_complete(
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+[33m========================================================== [32m15 passed[0m, [33m[1m16 warnings[0m[33m in 2.94s[0m[33m ==========================================================[0m
+[1m[7m%[27m[1m[0m                                                                                                                                                     [0m[27m[24m[JAnuj.Agrawal@MB-J9RG45HJ9W q-taskboard % [K[?2004h[7mdocker-compose exec frontend npm test[27m[37D[27md[27mo[27mc[27mk[27me[27mr[27m-[27mc[27mo[27mm[27mp[27mo[27ms[27me[27m [27me[27mx[27me[27mc[27m [27mf[27mr[27mo[27mn[27mt[27me[27mn[27md[27m [27mn[27mp[27mm[27m [27mt[27me[27ms[27mt[?2004l
+
+> taskboard-frontend@1.0.0 test
+> vitest run
+
+[1G[0K[33mThe CJS build of Vite's Node API is deprecated. See https://vite.dev/guide/troubleshooting.html#vite-cjs-node-api-deprecated for more details.[39m
+
+[1m[7m[36m RUN [39m[27m[22m [36mv2.1.9 [39m[90m/app[39m
+
+(node:58) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///app/postcss.config.js is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /app/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[?25l [32m✓[39m [2msrc/tests/[22mschemas[2m.test.ts[22m[2m (6)[22m
+[?25l[2K[1A[2K[G [32m✓[39m [2msrc/tests/[22mschemas[2m.test.ts[22m[2m (6)[22m
+ [90m·[39m [2msrc/tests/[22mTaskCard[2m.test.tsx[22m[2m (3)[22m
+[?25l[?25l[2K[1A[2K[1A[2K[G [32m✓[39m [2msrc/tests/[22mTaskCard[2m.test.tsx[22m[2m (3)[22m
+ [32m✓[39m [2msrc/tests/[22mschemas[2m.test.ts[22m[2m (6)[22m
+
+[2m Test Files [22m [1m[32m2 passed[39m[22m[90m (2)[39m
+[2m      Tests [22m [1m[32m9 passed[39m[22m[90m (9)[39m
+[2m   Start at [22m 21:57:17
+[2m   Duration [22m 481ms[2m (transform 44ms, setup 55ms, collect 74ms, tests 43ms, environment 324ms, prepare 178ms)[22m
+
+[?25h[?25h[1G[0K\[1G[0K[1m[7m%[27m[1m[0m                                                                                                                                                     [0m[27m[24m[JAnuj.Agrawal@MB-J9RG45HJ9W q-taskboard % [K[?2004hggit checku out -b assignment -con mpletion[?2004l
+Switched to a new branch 'assignment-completion'
+[1m[7m%[27m[1m[0m                                                                                                                                                     [0m[27m[24m[JAnuj.Agrawal@MB-J9RG45HJ9W q-taskboard % [K[?2004h[7m### --- LOGIN (get a token for any seeded user) ---[27m
+[7mMEERA_TOKEN=$(curl -s -X POST http://localhost:8000/api/auth/login \[27m[K
+[7m  -H "Content-Type: application/json" \[27m[K
+[7m  -d '{"email":"meera@taskboard.dev","password":"password123"}' \[27m[K
+[7m  | python3 -c "import sys,json; print(json.load(sys.stdin)['token'])")[27m[K
+[K
+[7mLINA_TOKEN=$(curl -s -X POST http://localhost:8000/api/auth/login \[27m[K
+[7m  -H "Content-Type: application/json" \[27m[K
+[7m  -d '{"email":"lina@example.com","password":"password123"}' \[27m[K
+[7m  | python3 -c "import sys,json; print(json.load(sys.stdin)['token'])")[27m[K[9A[30D[27m#[27m#[27m#[27m [27m-[27m-[27m-[27m [27mL[27mO[27mG[27mI[27mN[27m [27m([27mg[27me[27mt[27m [27ma[27m [27mt[27mo[27mk[27me[27mn[27m [27mf[27mo[27mr[27m [27ma[27mn[27my[27m [27ms[27me[27me[27md[27me[27md[27m [27mu[27ms[27me[27mr[27m)[27m [27m-[27m-[27m-[1B[27mM[27mE[27mE[27mR[27mA[27m_[27mT[27mO[27mK[27mE[27mN[27m=[27m$[27m([27mc[27mu[27mr[27ml[27m [27m-[27ms[27m [27m-[27mX[27m [27mP[27mO[27mS[27mT[27m [27mh[27mt[27mt[27mp[27m:[27m/[27m/[27ml[27mo[27mc[27ma[27ml[27mh[27mo[27ms[27mt[27m:[27m8[27m0[27m0[27m0[27m/[27ma[27mp[27mi[27m/[27ma[27mu[27mt[27mh[27m/[27ml[27mo[27mg[27mi[27mn[27m [27m\[1B[27m [27m [27m-[27mH[27m [27m"[27mC[27mo[27mn[27mt[27me[27mn[27mt[27m-[27mT[27my[27mp[27me[27m:[27m [27ma[27mp[27mp[27ml[27mi[27mc[27ma[27mt[27mi[27mo[27mn[27m/[27mj[27ms[27mo[27mn[27m"[27m [27m\[1B[27m [27m [27m-[27md[27m [27m'[27m{[27m"[27me[27mm[27ma[27mi[27ml[27m"[27m:[27m"[27mm[27me[27me[27mr[27ma[27m@[27mt[27ma[27ms[27mk[27mb[27mo[27ma[27mr[27md[27m.[27md[27me[27mv[27m"[27m,[27m"[27mp[27ma[27ms[27ms[27mw[27mo[27mr[27md[27m"[27m:[27m"[27mp[27ma[27ms[27ms[27mw[27mo[27mr[27md[27m1[27m2[27m3[27m"[27m}[27m'[27m [27m\[1B[27m [27m [27m|[27m [27mp[27my[27mt[27mh[27mo[27mn[27m3[27m [27m-[27mc[27m [27m"[27mi[27mm[27mp[27mo[27mr[27mt[27m [27ms[27my[27ms[27m,[27mj[27ms[27mo[27mn[27m;[27m [27mp[27mr[27mi[27mn[27mt[27m([27mj[27ms[27mo[27mn[27m.[27ml[27mo[27ma[27md[27m([27ms[27my[27ms[27m.[27ms[27mt[27md[27mi[27mn[27m)[27m[[27m'[27mt[27mo[27mk[27me[27mn[27m'[27m][27m)[27m"[27m)[2B[27mL[27mI[27mN[27mA[27m_[27mT[27mO[27mK[27mE[27mN[27m=[27m$[27m([27mc[27mu[27mr[27ml[27m [27m-[27ms[27m [27m-[27mX[27m [27mP[27mO[27mS[27mT[27m [27mh[27mt[27mt[27mp[27m:[27m/[27m/[27ml[27mo[27mc[27ma[27ml[27mh[27mo[27ms[27mt[27m:[27m8[27m0[27m0[27m0[27m/[27ma[27mp[27mi[27m/[27ma[27mu[27mt[27mh[27m/[27ml[27mo[27mg[27mi[27mn[27m [27m\[1B[27m [27m [27m-[27mH[27m [27m"[27mC[27mo[27mn[27mt[27me[27mn[27mt[27m-[27mT[27my[27mp[27me[27m:[27m [27ma[27mp[27mp[27ml[27mi[27mc[27ma[27mt[27mi[27mo[27mn[27m/[27mj[27ms[27mo[27mn[27m"[27m [27m\[1B[27m [27m [27m-[27md[27m [27m'[27m{[27m"[27me[27mm[27ma[27mi[27ml[27m"[27m:[27m"[27ml[27mi[27mn[27ma[27m@[27me[27mx[27ma[27mm[27mp[27ml[27me[27m.[27mc[27mo[27mm[27m"[27m,[27m"[27mp[27ma[27ms[27ms[27mw[27mo[27mr[27md[27m"[27m:[27m"[27mp[27ma[27ms[27ms[27mw[27mo[27mr[27md[27m1[27m2[27m3[27m"[27m}[27m'[27m [27m\[1B[27m [27m [27m|[27m [27mp[27my[27mt[27mh[27mo[27mn[27m3[27m [27m-[27mc[27m [27m"[27mi[27mm[27mp[27mo[27mr[27mt[27m [27ms[27my[27ms[27m,[27mj[27ms[27mo[27mn[27m;[27m [27mp[27mr[27mi[27mn[27mt[27m([27mj[27ms[27mo[27mn[27m.[27ml[27mo[27ma[27md[27m([27ms[27my[27ms[27m.[27ms[27mt[27md[27mi[27mn[27m)[27m[[27m'[27mt[27mo[27mk[27me[27mn[27m'[27m][27m)[27m"[27m)[?2004l
+zsh: unknown group
+[1m[7m%[27m[1m[0m                                                                                                                                                     [0m[27m[24m[JAnuj.Agrawal@MB-J9RG45HJ9W q-taskboard % [K[?2004h[7mcurl -s http://localhost:8000/api/projects -H "Authorization: Bearer $MEERA_TOKEN" | python3 -m json.tool[27m
+[K
+[K
+[7m### --- GET A PROJECT'S ID BY NAME (as meera) ---[27m[K
+[7mQ3_ID=$(curl -s http://localhost:8000/api/projects -H "Authorization: Bearer $MEERA_TOKEN" \[27m[K
+[7m  | python3 -c "import sys,json; d=json.load(sys.stdin); print(next(p['id'] for p in d['projects'] if p['name']=='Q3 Launch'))")[27m[K
+[7mecho "Q3 Launch id: $Q3_ID"[27m[K
+[K
+[K
+[7m### --- GET A TASK ID FROM THAT PROJECT (as meera) ---[27m[K
+[7mTASK_ID=$(curl -s "http://localhost:8000/api/projects/$Q3_ID/tasks" -H "Authorization: Bearer $MEERA_TOKEN" \[27m[K
+[7m  | python3 -c "import sys,json; print(json.load(sys.stdin)['tasks'][0]['id'])")[27m[K
+[7mecho "Task id: $TASK_ID"[27m[K[12A[17C[27mc[27mu[27mr[27ml[27m [27m-[27ms[27m [27mh[27mt[27mt[27mp[27m:[27m/[27m/[27ml[27mo[27mc[27ma[27ml[27mh[27mo[27ms[27mt[27m:[27m8[27m0[27m0[27m0[27m/[27ma[27mp[27mi[27m/[27mp[27mr[27mo[27mj[27me[27mc[27mt[27ms[27m [27m-[27mH[27m [27m"[27mA[27mu[27mt[27mh[27mo[27mr[27mi[27mz[27ma[27mt[27mi[27mo[27mn[27m:[27m [27mB[27me[27ma[27mr[27me[27mr[27m [27m$[27mM[27mE[27mE[27mR[27mA[27m_[27mT[27mO[27mK[27mE[27mN[27m"[27m [27m|[27m [27mp[27my[27mt[27mh[27mo[27mn[27m3[27m [27m-[27mm[27m [27mj[27ms[27mo[27mn[27m.[27mt[27mo[27mo[27ml[3B[27m#[27m#[27m#[27m [27m-[27m-[27m-[27m [27mG[27mE[27mT[27m [27mA[27m [27mP[27mR[27mO[27mJ[27mE[27mC[27mT[27m'[27mS[27m [27mI[27mD[27m [27mB[27mY[27m [27mN[27mA[27mM[27mE[27m [27m([27ma[27ms[27m [27mm[27me[27me[27mr[27ma[27m)[27m [27m-[27m-[27m-[1B[27mQ[27m3[27m_[27mI[27mD[27m=[27m$[27m([27mc[27mu[27mr[27ml[27m [27m-[27ms[27m [27mh[27mt[27mt[27mp[27m:[27m/[27m/[27ml[27mo[27mc[27ma[27ml[27mh[27mo[27ms[27mt[27m:[27m8[27m0[27m0[27m0[27m/[27ma[27mp[27mi[27m/[27mp[27mr[27mo[27mj[27me[27mc[27mt[27ms[27m [27m-[27mH[27m [27m"[27mA[27mu[27mt[27mh[27mo[27mr[27mi[27mz[27ma[27mt[27mi[27mo[27mn[27m:[27m [27mB[27me[27ma[27mr[27me[27mr[27m [27m$[27mM[27mE[27mE[27mR[27mA[27m_[27mT[27mO[27mK[27mE[27mN[27m"[27m [27m\[1B[27m [27m [27m|[27m [27mp[27my[27mt[27mh[27mo[27mn[27m3[27m [27m-[27mc[27m [27m"[27mi[27mm[27mp[27mo[27mr[27mt[27m [27ms[27my[27ms[27m,[27mj[27ms[27mo[27mn[27m;[27m [27md[27m=[27mj[27ms[27mo[27mn[27m.[27ml[27mo[27ma[27md[27m([27ms[27my[27ms[27m.[27ms[27mt[27md[27mi[27mn[27m)[27m;[27m [27mp[27mr[27mi[27mn[27mt[27m([27mn[27me[27mx[27mt[27m([27mp[27m[[27m'[27mi[27md[27m'[27m][27m [27mf[27mo[27mr[27m [27mp[27m [27mi[27mn[27m [27md[27m[[27m'[27mp[27mr[27mo[27mj[27me[27mc[27mt[27ms[27m'[27m][27m [27mi[27mf[27m [27mp[27m[[27m'[27mn[27ma[27mm[27me[27m'[27m][27m=[27m=[27m'[27mQ[27m3[27m [27mL[27ma[27mu[27mn[27mc[27mh[27m'[27m)[27m)[27m"[27m)[1B[27me[27mc[27mh[27mo[27m [27m"[27mQ[27m3[27m [27mL[27ma[27mu[27mn[27mc[27mh[27m [27mi[27md[27m:[27m [27m$[27mQ[27m3[27m_[27mI[27mD[27m"[3B[27m#[27m#[27m#[27m [27m-[27m-[27m-[27m [27mG[27mE[27mT[27m [27mA[27m [27mT[27mA[27mS[27mK[27m [27mI[27mD[27m [27mF[27mR[27mO[27mM[27m [27mT[27mH[27mA[27mT[27m [27mP[27mR[27mO[27mJ[27mE[27mC[27mT[27m [27m([27ma[27ms[27m [27mm[27me[27me[27mr[27ma[27m)[27m [27m-[27m-[27m-[1B[27mT[27mA[27mS[27mK[27m_[27mI[27mD[27m=[27m$[27m([27mc[27mu[27mr[27ml[27m [27m-[27ms[27m [27m"[27mh[27mt[27mt[27mp[27m:[27m/[27m/[27ml[27mo[27mc[27ma[27ml[27mh[27mo[27ms[27mt[27m:[27m8[27m0[27m0[27m0[27m/[27ma[27mp[27mi[27m/[27mp[27mr[27mo[27mj[27me[27mc[27mt[27ms[27m/[27m$[27mQ[27m3[27m_[27mI[27mD[27m/[27mt[27ma[27ms[27mk[27ms[27m"[27m [27m-[27mH[27m [27m"[27mA[27mu[27mt[27mh[27mo[27mr[27mi[27mz[27ma[27mt[27mi[27mo[27mn[27m:[27m [27mB[27me[27ma[27mr[27me[27mr[27m [27m$[27mM[27mE[27mE[27mR[27mA[27m_[27mT[27mO[27mK[27mE[27mN[27m"[27m [27m\[1B[27m [27m [27m|[27m [27mp[27my[27mt[27mh[27mo[27mn[27m3[27m [27m-[27mc[27m [27m"[27mi[27mm[27mp[27mo[27mr[27mt[27m [27ms[27my[27ms[27m,[27mj[27ms[27mo[27mn[27m;[27m [27mp[27mr[27mi[27mn[27mt[27m([27mj[27ms[27mo[27mn[27m.[27ml[27mo[27ma[27md[27m([27ms[27my[27ms[27m.[27ms[27mt[27md[27mi[27mn[27m)[27m[[27m'[27mt[27ma[27ms[27mk[27ms[27m'[27m][27m[[27m0[27m][27m[[27m'[27mi[27md[27m'[27m][27m)[27m"[27m)[1B[27me[27mc[27mh[27mo[27m [27m"[27mT[27ma[27ms[27mk[27m [27mi[27md[27m:[27m [27m$[27mT[27mA[27mS[27mK[27m_[27mI[27mD[27m"[?2004l
+[0m[27m[24m[Jquote> [K[?2004h[?2004l
+[0m[27m[24m[Jquote> [K[?2004h[?2004l
+[0m[27m[24m[Jquote> [K[?2004h[?2004l
+[1m[7m%[27m[1m[0m                                                                                                                                                     [0m[27m[24m[JAnuj.Agrawal@MB-J9RG45HJ9W q-taskboard % [K[?2004h[7mcurl -s http://localhost:8000/api/projects -H "Authorization: Bearer $MEERA_TOKEN" | python3 -m json.tool[27m[105D[27mc[27mu[27mr[27ml[27m [27m-[27ms[27m [27mh[27mt[27mt[27mp[27m:[27m/[27m/[27ml[27mo[27mc[27ma[27ml[27mh[27mo[27ms[27mt[27m:[27m8[27m0[27m0[27m0[27m/[27ma[27mp[27mi[27m/[27mp[27mr[27mo[27mj[27me[27mc[27mt[27ms[27m [27m-[27mH[27m [27m"[27mA[27mu[27mt[27mh[27mo[27mr[27mi[27mz[27ma[27mt[27mi[27mo[27mn[27m:[27m [27mB[27me[27ma[27mr[27me[27mr[27m [27m$[27mM[27mE[27mE[27mR[27mA[27m_[27mT[27mO[27mK[27mE[27mN[27m"[27m [27m|[27m [27mp[27my[27mt[27mh[27mo[27mn[27m3[27m [27m-[27mm[27m [27mj[27ms[27mo[27mn[27m.[27mt[27mo[27mo[27ml
+[K
+[K
+### --- GET A PROJECT'S ID BY NAME (as meera) ---[K
+Q3_ID=$(curl -s http://localhost:8000/api/projects -H "Authorization: Bearer $MEERA_TOKEN" \[K
+  | python3 -c "import sys,json; d=json.load(sys.stdin); print(next(p['id'] for p in d['projects'] if p['name']=='Q3 Launch'))")[K
+echo "Q3 Launch id: $Q3_ID"[K
+[K
+[K
+### --- GET A TASK ID FROM THAT PROJECT (as meera) ---[K
+TASK_ID=$(curl -s "http://localhost:8000/api/projects/$Q3_ID/tasks" -H "Authorization: Bearer $MEERA_TOKEN" \[K
+  | python3 -c "import sys,json; print(json.load(sys.stdin)['tasks'][0]['id'])")[K
+echo "Task id: $TASK_ID"[K
+[K
+[K[K[A[A[24C[1B[1B[13A[K[1B[K[1B[K[1B[K[1B[K[1B[K[1B[K[1B[K[1B[K[1B[K[1B[K[1B[K[1B[K[1B[K[14A[146C[?2004l[1B{
+    [1m"projects"[0m: [
+        {
+            [1m"id"[0m: [32m"fff571ea-ba5a-4c67-b165-0b7b9f36a815"[0m,
+            [1m"name"[0m: [32m"Internal Tools Cleanup"[0m,
+            [1m"description"[0m: [32m"Retire legacy admin tools and consolidate into the new console."[0m,
+            [1m"role"[0m: [32m"admin"[0m,
+            [1m"owner"[0m: {
+                [1m"id"[0m: [32m"95deb38d-2c03-445e-a4f0-be4fee72f2c1"[0m,
+                [1m"email"[0m: [32m"meera@taskboard.dev"[0m,
+                [1m"name"[0m: [32m"Meera Iyer"[0m
+            },
+            [1m"taskCount"[0m: [33m0[0m,
+            [1m"createdAt"[0m: [32m"2026-09-13T22:05:27.588420+00:00"[0m
+        },
+        {
+            [1m"id"[0m: [32m"8676c715-5f0d-4fff-a3f3-ffbe33d2c611"[0m,
+            [1m"name"[0m: [32m"Customer Onboarding Revamp"[0m,
+            [1m"description"[0m: [32m"Reduce time-to-first-value from 9 days to under 3 days."[0m,
+            [1m"role"[0m: [32m"member"[0m,
+            [1m"owner"[0m: {
+                [1m"id"[0m: [32m"6e4d9e20-16aa-4533-bf42-4f52cf388915"[0m,
+                [1m"email"[0m: [32m"arjun@taskboard.dev"[0m,
+                [1m"name"[0m: [32m"Arjun Rao"[0m
+            },
+            [1m"taskCount"[0m: [33m5[0m,
+            [1m"createdAt"[0m: [32m"2026-09-13T22:05:27.587334+00:00"[0m
+        },
+        {
+            [1m"id"[0m: [32m"74ec4f00-568b-4642-bc06-e18323a9ba38"[0m,
+            [1m"name"[0m: [32m"Q3 Launch"[0m,
+            [1m"description"[0m: [32m"Coordinate the Q3 product launch across engineering, design, and marketing."[0m,
+            [1m"role"[0m: [32m"admin"[0m,
+            [1m"owner"[0m: {
+                [1m"id"[0m: [32m"95deb38d-2c03-445e-a4f0-be4fee72f2c1"[0m,
+                [1m"email"[0m: [32m"meera@taskboard.dev"[0m,
+                [1m"name"[0m: [32m"Meera Iyer"[0m
+            },
+            [1m"taskCount"[0m: [33m7[0m,
+            [1m"createdAt"[0m: [32m"2026-09-13T22:05:27.585173+00:00"[0m
+        }
+    ]
+}
+[1m[7m%[27m[1m[0m                                                                                                                                                     [0m[27m[24m[JAnuj.Agrawal@MB-J9RG45HJ9W q-taskboard % [K[?2004h[7mQ3_ID=$(curl -s http://localhost:8000/api/projects -H "Authorization: Bearer $MEERA_TOKEN" \[27m
+[7m  | python3 -c "import sys,json; d=json.load(sys.stdin); print(next(p['id'] for p in d['projects'] if p['name']=='Q3 Launch'))")[27m[K
+[7mecho "Q3 Launch id: $Q3_ID"[27m[K[A[A[14C[27mQ[27m3[27m_[27mI[27mD[27m=[27m$[27m([27mc[27mu[27mr[27ml[27m [27m-[27ms[27m [27mh[27mt[27mt[27mp[27m:[27m/[27m/[27ml[27mo[27mc[27ma[27ml[27mh[27mo[27ms[27mt[27m:[27m8[27m0[27m0[27m0[27m/[27ma[27mp[27mi[27m/[27mp[27mr[27mo[27mj[27me[27mc[27mt[27ms[27m [27m-[27mH[27m [27m"[27mA[27mu[27mt[27mh[27mo[27mr[27mi[27mz[27ma[27mt[27mi[27mo[27mn[27m:[27m [27mB[27me[27ma[27mr[27me[27mr[27m [27m$[27mM[27mE[27mE[27mR[27mA[27m_[27mT[27mO[27mK[27mE[27mN[27m"[27m [27m\[1B[27m [27m [27m|[27m [27mp[27my[27mt[27mh[27mo[27mn[27m3[27m [27m-[27mc[27m [27m"[27mi[27mm[27mp[27mo[27mr[27mt[27m [27ms[27my[27ms[27m,[27mj[27ms[27mo[27mn[27m;[27m [27md[27m=[27mj[27ms[27mo[27mn[27m.[27ml[27mo[27ma[27md[27m([27ms[27my[27ms[27m.[27ms[27mt[27md[27mi[27mn[27m)[27m;[27m [27mp[27mr[27mi[27mn[27mt[27m([27mn[27me[27mx[27mt[27m([27mp[27m[[27m'[27mi[27md[27m'[27m][27m [27mf[27mo[27mr[27m [27mp[27m [27mi[27mn[27m [27md[27m[[27m'[27mp[27mr[27mo[27mj[27me[27mc[27mt[27ms[27m'[27m][27m [27mi[27mf[27m [27mp[27m[[27m'[27mn[27ma[27mm[27me[27m'[27m][27m=[27m=[27m'[27mQ[27m3[27m [27mL[27ma[27mu[27mn[27mc[27mh[27m'[27m)[27m)[27m"[27m)[1B[27me[27mc[27mh[27mo[27m [27m"[27mQ[27m3[27m [27mL[27ma[27mu[27mn[27mc[27mh[27m [27mi[27md[27m:[27m [27m$[27mQ[27m3[27m_[27mI[27mD[27m"[?2004l
+Q3 Launch id: 74ec4f00-568b-4642-bc06-e18323a9ba38
+[1m[7m%[27m[1m[0m                                                                                                                                                     [0m[27m[24m[JAnuj.Agrawal@MB-J9RG45HJ9W q-taskboard % [K[?2004h[7mTASK_ID=$(curl -s "http://localhost:8000/api/projects/$Q3_ID/tasks" -H "Authorization: Bearer $MEERA_TOKEN" [7m\[27m[K
+[7m  | python3 -c "import sys,json; print(json.load(sys.stdin)['tasks'][0]['id'])")[27m[K
+[7mecho "Task id: $TASK_ID"[27m[K[3A[17C[27mT[27mA[27mS[27mK[27m_[27mI[27mD[27m=[27m$[27m([27mc[27mu[27mr[27ml[27m [27m-[27ms[27m [27m"[27mh[27mt[27mt[27mp[27m:[27m/[27m/[27ml[27mo[27mc[27ma[27ml[27mh[27mo[27ms[27mt[27m:[27m8[27m0[27m0[27m0[27m/[27ma[27mp[27mi[27m/[27mp[27mr[27mo[27mj[27me[27mc[27mt[27ms[27m/[27m$[27mQ[27m3[27m_[27mI[27mD[27m/[27mt[27ma[27ms[27mk[27ms[27m"[27m [27m-[27mH[27m [27m"[27mA[27mu[27mt[27mh[27mo[27mr[27mi[27mz[27ma[27mt[27mi[27mo[27mn[27m:[27m [27mB[27me[27ma[27mr[27me[27mr[27m [27m$[27mM[27mE[27mE[27mR[27mA[27m_[27mT[27mO[27mK[27mE[27mN[27m"[27m \[1B[27m [27m [27m|[27m [27mp[27my[27mt[27mh[27mo[27mn[27m3[27m [27m-[27mc[27m [27m"[27mi[27mm[27mp[27mo[27mr[27mt[27m [27ms[27my[27ms[27m,[27mj[27ms[27mo[27mn[27m;[27m [27mp[27mr[27mi[27mn[27mt[27m([27mj[27ms[27mo[27mn[27m.[27ml[27mo[27ma[27md[27m([27ms[27my[27ms[27m.[27ms[27mt[27md[27mi[27mn[27m)[27m[[27m'[27mt[27ma[27ms[27mk[27ms[27m'[27m][27m[[27m0[27m][27m[[27m'[27mi[27md[27m'[27m][27m)[27m"[27m)[1B[27me[27mc[27mh[27mo[27m [27m"[27mT[27ma[27ms[27mk[27m [27mi[27md[27m:[27m [27m$[27mT[27mA[27mS[27mK[27m_[27mI[27mD[27m"[?2004l
+Task id: 0083c78a-08fd-403c-8dd3-87c13f42a4ae
+[1m[7m%[27m[1m[0m                                                                                                                                                     [0m[27m[24m[JAnuj.Agrawal@MB-J9RG45HJ9W q-taskboard % [K[?2004h[7mcurl -s -X PATCH "http://localhost:8000/api/tasks/$TASK_ID" \[27m
+[7m  -H "Authorization: Bearer $LINA_TOKEN" -H "Content-Type: application/json" \[27m[K
+[7m  -d '{"title":"HACKED BY OUTSIDER","status":"done"}' -w "\nHTTP_STATUS:%{http_code}\n"[27m[K[A[A[46D[27mc[27mu[27mr[27ml[27m [27m-[27ms[27m [27m-[27mX[27m [27mP[27mA[27mT[27mC[27mH[27m [27m"[27mh[27mt[27mt[27mp[27m:[27m/[27m/[27ml[27mo[27mc[27ma[27ml[27mh[27mo[27ms[27mt[27m:[27m8[27m0[27m0[27m0[27m/[27ma[27mp[27mi[27m/[27mt[27ma[27ms[27mk[27ms[27m/[27m$[27mT[27mA[27mS[27mK[27m_[27mI[27mD[27m"[27m [27m\[1B[27m [27m [27m-[27mH[27m [27m"[27mA[27mu[27mt[27mh[27mo[27mr[27mi[27mz[27ma[27mt[27mi[27mo[27mn[27m:[27m [27mB[27me[27ma[27mr[27me[27mr[27m [27m$[27mL[27mI[27mN[27mA[27m_[27mT[27mO[27mK[27mE[27mN[27m"[27m [27m-[27mH[27m [27m"[27mC[27mo[27mn[27mt[27me[27mn[27mt[27m-[27mT[27my[27mp[27me[27m:[27m [27ma[27mp[27mp[27ml[27mi[27mc[27ma[27mt[27mi[27mo[27mn[27m/[27mj[27ms[27mo[27mn[27m"[27m [27m\[1B[27m [27m [27m-[27md[27m [27m'[27m{[27m"[27mt[27mi[27mt[27ml[27me[27m"[27m:[27m"[27mH[27mA[27mC[27mK[27mE[27mD[27m [27mB[27mY[27m [27mO[27mU[27mT[27mS[27mI[27mD[27mE[27mR[27m"[27m,[27m"[27ms[27mt[27ma[27mt[27mu[27ms[27m"[27m:[27m"[27md[27mo[27mn[27me[27m"[27m}[27m'[27m [27m-[27mw[27m [27m"[27m\[27mn[27mH[27mT[27mT[27mP[27m_[27mS[27mT[27mA[27mT[27mU[27mS[27m:[27m%[27m{[27mh[27mt[27mt[27mp[27m_[27mc[27mo[27md[27me[27m}[27m\[27mn[27m"[?2004l
+{"task":{"id":"0083c78a-08fd-403c-8dd3-87c13f42a4ae","project_id":"74ec4f00-568b-4642-bc06-e18323a9ba38","title":"HACKED BY OUTSIDER","description":"Detail for: Finalize launch date with marketing","status":"done","assignee_id":"95deb38d-2c03-445e-a4f0-be4fee72f2c1","created_by_id":"95deb38d-2c03-445e-a4f0-be4fee72f2c1","position":0,"created_at":"2026-09-13T22:05:27.588909Z","updated_at":"2026-09-13T22:11:49.488093Z","assignee":{"id":"95deb38d-2c03-445e-a4f0-be4fee72f2c1","email":"meera@taskboard.dev","name":"Meera Iyer"}}}
+HTTP_STATUS:200
+[1m[7m%[27m[1m[0m                                                                                                                                                     [0m[27m[24m[JAnuj.Agrawal@MB-J9RG45HJ9W q-taskboard % [K[?2004hddocker compose exec backend python -m pytest project/s/[1Ctests.py -v[?2004l
+[1m================================================================ test session starts ================================================================[0m
+platform linux -- Python 3.12.14, pytest-8.4.2, pluggy-1.6.0 -- /usr/local/bin/python
+cachedir: .pytest_cache
+django: version: 5.2.17, settings: taskboard.settings (from ini)
+rootdir: /app
+configfile: pytest.ini
+plugins: django-4.14.0
+[1mcollecting ... [0m[1mcollected 9 items                                                                                                                                   [0m
+
+projects/tests.py::TestProjects::test_create_project [32mPASSED[0m[32m                                                                                   [ 11%][0m
+projects/tests.py::TestProjects::test_list_only_returns_member_projects [32mPASSED[0m[33m                                                                [ 22%][0m
+projects/tests.py::TestProjects::test_get_project_detail [32mPASSED[0m[33m                                                                               [ 33%][0m
+projects/tests.py::TestProjects::test_non_member_cannot_view_project [32mPASSED[0m[33m                                                                   [ 44%][0m
+projects/tests.py::TestTasks::test_create_task [32mPASSED[0m[33m                                                                                         [ 55%][0m
+projects/tests.py::TestTasks::test_viewers_cannot_create_tasks [32mPASSED[0m[33m                                                                         [ 66%][0m
+projects/tests.py::TestTasks::test_delete_task_requires_membership [32mPASSED[0m[33m                                                                     [ 77%][0m
+projects/tests.py::TestTasks::test_non_member_cannot_update_task [31mFAILED[0m[31m                                                                       [ 88%][0m
+projects/tests.py::TestTasks::test_viewer_cannot_update_task [31mFAILED[0m[31m                                                                           [100%][0m
+
+===================================================================== FAILURES ======================================================================
+[31m[1m___________________________________________________ TestTasks.test_non_member_cannot_update_task ____________________________________________________[0m
+
+self = <projects.tests.TestTasks object at 0xffff967ce8d0>, client = <rest_framework.test.APIClient object at 0xffff96481520>
+user = <User: meera@taskboard.dev>
+
+    [0m[94mdef[39;49;00m[90m [39;49;00m[92mtest_non_member_cannot_update_task[39;49;00m([96mself[39;49;00m, client, user):[90m[39;49;00m
+        owner = User.objects.create_user(email=[33m'[39;49;00m[33mowner@example.com[39;49;00m[33m'[39;49;00m, name=[33m'[39;49;00m[33mOwner[39;49;00m[33m'[39;49;00m, password=[33m'[39;49;00m[33mpassword123[39;49;00m[33m'[39;49;00m)[90m[39;49;00m
+        project = Project.objects.create(name=[33m'[39;49;00m[33mP[39;49;00m[33m'[39;49;00m, owner=owner)[90m[39;49;00m
+        Membership.objects.create(user=owner, project=project, role=[33m'[39;49;00m[33madmin[39;49;00m[33m'[39;49;00m)[90m[39;49;00m
+        task = Task.objects.create(project=project, title=[33m'[39;49;00m[33mA task[39;49;00m[33m'[39;49;00m, created_by=owner)[90m[39;49;00m
+    [90m[39;49;00m
+        resp = client.post([33m'[39;49;00m[33m/api/auth/login[39;49;00m[33m'[39;49;00m, {[33m'[39;49;00m[33memail[39;49;00m[33m'[39;49;00m: [33m'[39;49;00m[33mmeera@taskboard.dev[39;49;00m[33m'[39;49;00m, [33m'[39;49;00m[33mpassword[39;49;00m[33m'[39;49;00m: [33m'[39;49;00m[33mpassword123[39;49;00m[33m'[39;49;00m}, [96mformat[39;49;00m=[33m'[39;49;00m[33mjson[39;49;00m[33m'[39;49;00m)[90m[39;49;00m
+        client.credentials(HTTP_AUTHORIZATION=[33mf[39;49;00m[33m"[39;49;00m[33mBearer [39;49;00m[33m{[39;49;00mresp.data[[33m'[39;49;00m[33mtoken[39;49;00m[33m'[39;49;00m][33m}[39;49;00m[33m"[39;49;00m)[90m[39;49;00m
+    [90m[39;49;00m
+        response = client.patch([33mf[39;49;00m[33m'[39;49;00m[33m/api/tasks/[39;49;00m[33m{[39;49;00mtask.id[33m}[39;49;00m[33m'[39;49;00m, {[33m'[39;49;00m[33mtitle[39;49;00m[33m'[39;49;00m: [33m'[39;49;00m[33mhijacked[39;49;00m[33m'[39;49;00m}, [96mformat[39;49;00m=[33m'[39;49;00m[33mjson[39;49;00m[33m'[39;49;00m)[90m[39;49;00m
+>       [94massert[39;49;00m response.status_code == [94m403[39;49;00m[90m[39;49;00m
+[1m[31mE       assert 200 == 403[0m
+[1m[31mE        +  where 200 = <Response status_code=200, "application/json">.status_code[0m
+
+[1m[31mprojects/tests.py[0m:111: AssertionError
+[31m[1m_____________________________________________________ TestTasks.test_viewer_cannot_update_task ______________________________________________________[0m
+
+self = <projects.tests.TestTasks object at 0xffff967cee10>, client = <rest_framework.test.APIClient object at 0xffff964664e0>
+user = <User: meera@taskboard.dev>
+
+    [0m[94mdef[39;49;00m[90m [39;49;00m[92mtest_viewer_cannot_update_task[39;49;00m([96mself[39;49;00m, client, user):[90m[39;49;00m
+        owner = User.objects.create_user(email=[33m'[39;49;00m[33mowner@example.com[39;49;00m[33m'[39;49;00m, name=[33m'[39;49;00m[33mOwner[39;49;00m[33m'[39;49;00m, password=[33m'[39;49;00m[33mpassword123[39;49;00m[33m'[39;49;00m)[90m[39;49;00m
+        project = Project.objects.create(name=[33m'[39;49;00m[33mP[39;49;00m[33m'[39;49;00m, owner=owner)[90m[39;49;00m
+        Membership.objects.create(user=owner, project=project, role=[33m'[39;49;00m[33madmin[39;49;00m[33m'[39;49;00m)[90m[39;49;00m
+        Membership.objects.create(user=user, project=project, role=[33m'[39;49;00m[33mviewer[39;49;00m[33m'[39;49;00m)[90m[39;49;00m
+        task = Task.objects.create(project=project, title=[33m'[39;49;00m[33mA task[39;49;00m[33m'[39;49;00m, created_by=owner)[90m[39;49;00m
+    [90m[39;49;00m
+        resp = client.post([33m'[39;49;00m[33m/api/auth/login[39;49;00m[33m'[39;49;00m, {[33m'[39;49;00m[33memail[39;49;00m[33m'[39;49;00m: [33m'[39;49;00m[33mmeera@taskboard.dev[39;49;00m[33m'[39;49;00m, [33m'[39;49;00m[33mpassword[39;49;00m[33m'[39;49;00m: [33m'[39;49;00m[33mpassword123[39;49;00m[33m'[39;49;00m}, [96mformat[39;49;00m=[33m'[39;49;00m[33mjson[39;49;00m[33m'[39;49;00m)[90m[39;49;00m
+        client.credentials(HTTP_AUTHORIZATION=[33mf[39;49;00m[33m"[39;49;00m[33mBearer [39;49;00m[33m{[39;49;00mresp.data[[33m'[39;49;00m[33mtoken[39;49;00m[33m'[39;49;00m][33m}[39;49;00m[33m"[39;49;00m)[90m[39;49;00m
+    [90m[39;49;00m
+        response = client.patch([33mf[39;49;00m[33m'[39;49;00m[33m/api/tasks/[39;49;00m[33m{[39;49;00mtask.id[33m}[39;49;00m[33m'[39;49;00m, {[33m'[39;49;00m[33mtitle[39;49;00m[33m'[39;49;00m: [33m'[39;49;00m[33mhijacked[39;49;00m[33m'[39;49;00m}, [96mformat[39;49;00m=[33m'[39;49;00m[33mjson[39;49;00m[33m'[39;49;00m)[90m[39;49;00m
+>       [94massert[39;49;00m response.status_code == [94m403[39;49;00m[90m[39;49;00m
+[1m[31mE       assert 200 == 403[0m
+[1m[31mE        +  where 200 = <Response status_code=200, "application/json">.status_code[0m
+
+[1m[31mprojects/tests.py[0m:126: AssertionError
+------------------------------------------------------------- Captured stderr teardown --------------------------------------------------------------
+Destroying test database for alias 'default'...
+[33m================================================================= warnings summary ==================================================================[0m
+projects/tests.py::TestProjects::test_create_project
+projects/tests.py::TestProjects::test_list_only_returns_member_projects
+projects/tests.py::TestProjects::test_get_project_detail
+projects/tests.py::TestProjects::test_non_member_cannot_view_project
+projects/tests.py::TestTasks::test_create_task
+projects/tests.py::TestTasks::test_viewers_cannot_create_tasks
+projects/tests.py::TestTasks::test_delete_task_requires_membership
+projects/tests.py::TestTasks::test_non_member_cannot_update_task
+projects/tests.py::TestTasks::test_viewer_cannot_update_task
+  /usr/local/lib/python3.12/site-packages/jwt/api_jwt.py:147: InsecureKeyLengthWarning: The HMAC key is 20 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+    return self._jws.encode(
+
+projects/tests.py::TestProjects::test_create_project
+projects/tests.py::TestProjects::test_list_only_returns_member_projects
+projects/tests.py::TestProjects::test_get_project_detail
+projects/tests.py::TestProjects::test_non_member_cannot_view_project
+projects/tests.py::TestTasks::test_create_task
+projects/tests.py::TestTasks::test_viewers_cannot_create_tasks
+projects/tests.py::TestTasks::test_delete_task_requires_membership
+projects/tests.py::TestTasks::test_non_member_cannot_update_task
+projects/tests.py::TestTasks::test_viewer_cannot_update_task
+  /usr/local/lib/python3.12/site-packages/jwt/api_jwt.py:368: InsecureKeyLengthWarning: The HMAC key is 20 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+    decoded = self.decode_complete(
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+[36m[1m============================================================== short test summary info ==============================================================[0m
+[31mFAILED[0m projects/tests.py::[1mTestTasks::test_non_member_cannot_update_task[0m - assert 200 == 403
+[31mFAILED[0m projects/tests.py::[1mTestTasks::test_viewer_cannot_update_task[0m - assert 200 == 403
+[31m===================================================== [31m[1m2 failed[0m, [32m7 passed[0m, [33m18 warnings[0m[31m in 2.70s[0m[31m ======================================================[0m
+[1m[7m%[27m[1m[0m                                                                                                                                                     [0m[27m[24m[JAnuj.Agrawal@MB-J9RG45HJ9W q-taskboard % [K[?2004hdocker compose exec backend python -m pytest projects/tests.py -v[?2004l
+[1m================================================================ test session starts ================================================================[0m
+platform linux -- Python 3.12.14, pytest-8.4.2, pluggy-1.6.0 -- /usr/local/bin/python
+cachedir: .pytest_cache
+django: version: 5.2.17, settings: taskboard.settings (from ini)
+rootdir: /app
+configfile: pytest.ini
+plugins: django-4.14.0
+[1mcollecting ... [0m[1mcollected 9 items                                                                                                                                   [0m
+
+projects/tests.py::TestProjects::test_create_project [32mPASSED[0m[32m                                                                                   [ 11%][0m
+projects/tests.py::TestProjects::test_list_only_returns_member_projects [32mPASSED[0m[33m                                                                [ 22%][0m
+projects/tests.py::TestProjects::test_get_project_detail [32mPASSED[0m[33m                                                                               [ 33%][0m
+projects/tests.py::TestProjects::test_non_member_cannot_view_project [32mPASSED[0m[33m                                                                   [ 44%][0m
+projects/tests.py::TestTasks::test_create_task [32mPASSED[0m[33m                                                                                         [ 55%][0m
+projects/tests.py::TestTasks::test_viewers_cannot_create_tasks [32mPASSED[0m[33m                                                                         [ 66%][0m
+projects/tests.py::TestTasks::test_delete_task_requires_membership [32mPASSED[0m[33m                                                                     [ 77%][0m
+projects/tests.py::TestTasks::test_non_member_cannot_update_task [32mPASSED[0m[33m                                                                       [ 88%][0m
+projects/tests.py::TestTasks::test_viewer_cannot_update_task [32mPASSED[0m[33m                                                                           [100%][0m
+
+[33m================================================================= warnings summary ==================================================================[0m
+projects/tests.py::TestProjects::test_create_project
+projects/tests.py::TestProjects::test_list_only_returns_member_projects
+projects/tests.py::TestProjects::test_get_project_detail
+projects/tests.py::TestProjects::test_non_member_cannot_view_project
+projects/tests.py::TestTasks::test_create_task
+projects/tests.py::TestTasks::test_viewers_cannot_create_tasks
+projects/tests.py::TestTasks::test_delete_task_requires_membership
+projects/tests.py::TestTasks::test_non_member_cannot_update_task
+projects/tests.py::TestTasks::test_viewer_cannot_update_task
+  /usr/local/lib/python3.12/site-packages/jwt/api_jwt.py:147: InsecureKeyLengthWarning: The HMAC key is 20 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+    return self._jws.encode(
+
+projects/tests.py::TestProjects::test_create_project
+projects/tests.py::TestProjects::test_list_only_returns_member_projects
+projects/tests.py::TestProjects::test_get_project_detail
+projects/tests.py::TestProjects::test_non_member_cannot_view_project
+projects/tests.py::TestTasks::test_create_task
+projects/tests.py::TestTasks::test_viewers_cannot_create_tasks
+projects/tests.py::TestTasks::test_delete_task_requires_membership
+projects/tests.py::TestTasks::test_non_member_cannot_update_task
+projects/tests.py::TestTasks::test_viewer_cannot_update_task
+  /usr/local/lib/python3.12/site-packages/jwt/api_jwt.py:368: InsecureKeyLengthWarning: The HMAC key is 20 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+    decoded = self.decode_complete(
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+[33m========================================================== [32m9 passed[0m, [33m[1m18 warnings[0m[33m in 2.74s[0m[33m ===========================================================[0m
+[1m[7m%[27m[1m[0m                                                                                                                                                     [0m[27m[24m[JAnuj.Agrawal@MB-J9RG45HJ9W q-taskboard % [K[?2004h
