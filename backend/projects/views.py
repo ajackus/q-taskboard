@@ -3,8 +3,9 @@ from rest_framework.response import Response
 from rest_framework import status
 from django.db import connection
 from users.serializers import UserSerializer
-from .models import Project, Membership, Task
-from .serializers import ProjectDetailSerializer, TaskSerializer
+from .models import Project, Membership, Task, Comment
+from .serializers import ProjectDetailSerializer, TaskSerializer, CommentSerializer
+from .airtable_client import export_project_tasks, AirtableAdapterError
 
 
 def _get_membership(user, project_id):
@@ -168,6 +169,12 @@ class TaskDetailView(APIView):
         except Task.DoesNotExist:
             return Response({'error': 'not found'}, status=status.HTTP_404_NOT_FOUND)
 
+        membership = _get_membership(request.user, str(task.project_id))
+        if not membership:
+            return Response({'error': 'forbidden'}, status=status.HTTP_403_FORBIDDEN)
+        if not _can_edit_tasks(membership.role):
+            return Response({'error': 'viewers cannot update tasks'}, status=status.HTTP_403_FORBIDDEN)
+
         if 'title' in request.data:
             task.title = request.data['title'].strip()
         if 'description' in request.data:
@@ -198,6 +205,41 @@ class TaskDetailView(APIView):
 
         task.delete()
         return Response({'ok': True})
+
+
+class TaskCommentListCreateView(APIView):
+    def get(self, request, task_id):
+        try:
+            task = Task.objects.get(id=task_id)
+        except Task.DoesNotExist:
+            return Response({'error': 'not found'}, status=status.HTTP_404_NOT_FOUND)
+
+        membership = _get_membership(request.user, str(task.project_id))
+        if not membership:
+            return Response({'error': 'forbidden'}, status=status.HTTP_403_FORBIDDEN)
+
+        comments = Comment.objects.filter(task_id=task_id).select_related('author').order_by('created_at')
+        return Response({'comments': CommentSerializer(comments, many=True).data})
+
+    def post(self, request, task_id):
+        try:
+            task = Task.objects.get(id=task_id)
+        except Task.DoesNotExist:
+            return Response({'error': 'not found'}, status=status.HTTP_404_NOT_FOUND)
+
+        membership = _get_membership(request.user, str(task.project_id))
+        if not membership:
+            return Response({'error': 'forbidden'}, status=status.HTTP_403_FORBIDDEN)
+        if not _can_edit_tasks(membership.role):
+            return Response({'error': 'viewers cannot post comments'}, status=status.HTTP_403_FORBIDDEN)
+
+        body = (request.data.get('body') or '').strip()
+        if not body:
+            return Response({'error': 'body is required'}, status=status.HTTP_400_BAD_REQUEST)
+
+        comment = Comment.objects.create(task_id=task_id, author=request.user, body=body)
+        comment_data = CommentSerializer(Comment.objects.select_related('author').get(id=comment.id)).data
+        return Response({'comment': comment_data}, status=status.HTTP_201_CREATED)
 
 
 class MemberAddView(APIView):
@@ -231,6 +273,20 @@ class MemberAddView(APIView):
         return Response({'ok': True, 'role': membership_obj.role}, status=status.HTTP_201_CREATED if created else status.HTTP_200_OK)
 
 
+def _task_to_export_payload(task, project_id):
+    return {
+        'id': str(task.id),
+        'title': task.title,
+        'description': task.description,
+        'status': task.status,
+        'assigneeEmail': task.assignee.email if task.assignee else None,
+        'assigneeName': task.assignee.name if task.assignee else None,
+        'projectId': str(project_id),
+        'createdAt': task.created_at.isoformat(),
+        'updatedAt': task.updated_at.isoformat(),
+    }
+
+
 class ExportView(APIView):
     def post(self, request, project_id):
         membership = _get_membership(request.user, project_id)
@@ -240,4 +296,11 @@ class ExportView(APIView):
             return Response({'error': 'only admins and members can export'}, status=status.HTTP_403_FORBIDDEN)
 
         tasks = Task.objects.filter(project_id=project_id).select_related('assignee', 'created_by')
-        return Response({'exported': 0, 'tasks': TaskSerializer(tasks, many=True).data})
+        payload = [_task_to_export_payload(t, project_id) for t in tasks]
+
+        try:
+            result = export_project_tasks(payload)
+        except AirtableAdapterError as exc:
+            return Response({'error': str(exc)}, status=status.HTTP_502_BAD_GATEWAY)
+
+        return Response({'export': result})

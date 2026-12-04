@@ -21,6 +21,14 @@ export type ApiTask = {
   assignee?: ApiUser | null;
 };
 
+export type ApiComment = {
+  id: string;
+  task_id: string;
+  body: string;
+  created_at: string;
+  author: ApiUser;
+};
+
 export type ApiProjectMember = {
   id: string;
   role: Role;
@@ -37,6 +45,18 @@ export type ApiProjectDetail = {
   tasks: ApiTask[];
   createdAt: string;
   updatedAt: string;
+};
+
+export type ApiExportFailure = {
+  taskId: string;
+  error: string;
+};
+
+export type ApiExportResult = {
+  total: number;
+  created: number;
+  updated: number;
+  failed: ApiExportFailure[];
 };
 
 export const STATUS_LABELS: Record<TaskStatus, string> = {
